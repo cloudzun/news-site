@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T13:05:06.916095+00:00",
-  "count": 502,
+  "generated_at": "2026-12-09T00:02:24.935852+00:00",
+  "count": 520,
   "sources": [
     {
       "id": "36kr",
@@ -34,6 +34,215 @@
     }
   ],
   "items": [
+    {
+      "id": "986363dd15cb75cb",
+      "title": "奥迪拟在德国裁员 1.25 万人，员工怒斥“这是毁灭行动”",
+      "link": "https://www.ithome.com/1/038/968.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:46:25+00:00",
+      "summary": "IT之家 12 月 9 日消息，当地时间 8 日，据外媒 Automotive News 报道，奥迪计划在德国再裁员 12500 人，并大幅削减员工薪酬，以应对主要市场压力加剧、盈利能力持续承压的局面。此次新增裁员是在现有 7500 人裁员计划之外实施的，意味着奥迪的重组力度进一步升级，德国两大主要生产基地英戈尔施塔特和内卡苏尔姆将承受最大冲击，两地共有 5 万至 5.5 万名员工。奥迪最新提出的",
+      "fetched_at": "2026-12-09T00:02:18.184143+00:00"
+    },
+    {
+      "id": "e581edf78b7ae8d8",
+      "title": "台积电 CEO 魏哲家：无富余晶圆可分配，设备商交付滞后制约 AI 芯片供给",
+      "link": "https://www.ithome.com/1/038/967.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:45:24+00:00",
+      "summary": "IT之家 12 月 9 日消息，当地时间 12 月 4 日，在亚利桑那州举行的新厂奠基仪式上，台积电（TSMC）首席执行官魏哲家（C.C. Wei）指出，全球芯片短缺的根本原因在于光刻机和晶圆制造设备的匮乏。此次活动标志着台积电在该州的第五座晶圆厂正式破土动工。魏哲家的这番话虽以玩笑的口吻说出，但直指行业面临的真实瓶颈。这表明，先进芯片产能的制约因素已不再是厂房的建设进度，而是 ASML、应用材料",
+      "fetched_at": "2026-12-09T00:02:18.184198+00:00"
+    },
+    {
+      "id": "262f8b897ef09035",
+      "title": "2027 款惠普 HyperX Omen 16 笔记本实物图首曝",
+      "link": "https://www.ithome.com/1/038/966.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:43:20+00:00",
+      "summary": "IT之家 12 月 9 日消息，消息源 @94G8LA 昨日（12 月 8 日）在 X 平台发布推文，分享了一张图片，声称是惠普尚未发布的 2027 款 HyperX Omen 16 笔记本，但没有透露内部硬件的细节。IT之家附上相关截图如下：现款 HyperX Omen 16 同时提供 AMD 与英特尔两种配置，最高可选 Ryzen 9 9955HX3D 和酷睿 Ultra 9 290HX Pl",
+      "fetched_at": "2026-12-09T00:02:18.184237+00:00"
+    },
+    {
+      "id": "9715d4b940c114c5",
+      "title": "摩托罗拉 Moto G Power（2027）手机证件照曝光：5000 万像素主摄",
+      "link": "https://www.ithome.com/1/038/965.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:32:14+00:00",
+      "summary": "IT之家 12 月 9 日消息，科技媒体 Notebookcheck 昨日（12 月 8 日）发布博文，分享了一组来自 UL Solutions 数据库的图片，展示了摩托罗拉 Moto G Power（2027）手机证件照。外观方面，从公示的证件照来看，新机延续了上一代的蓝色布面质感后盖，但调整了后摄相机模组，取消了上一代的边缘延伸式模组，换成与摩托罗拉 Edge 70 相近的方形模组，模组上的标",
+      "fetched_at": "2026-12-09T00:02:18.184266+00:00"
+    },
+    {
+      "id": "8813adcb79f5f0db",
+      "title": "145 亿美元！三星将收购散热巨头 Modexus，布局数据中心制冷领域",
+      "link": "https://www.ithome.com/1/038/964.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:30:46+00:00",
+      "summary": "IT之家 12 月 9 日消息，三星电子今天（9 日）上午宣布将收购全球领先的热管理技术及商用暖通空调解决方案企业 Modexus Solutions，以扩大在数据中心制冷领域的业务布局。三星与 Modexus 签署了最终收购协议，交易股权价值约 145 亿美元（IT之家注：现汇率约合 968.56 亿元人民币）。收购完成后，Modexus 将成为三星旗下全资独立子公司。根据新闻稿，借助 Mode",
+      "fetched_at": "2026-12-09T00:02:18.184304+00:00"
+    },
+    {
+      "id": "c345b496d1f42659",
+      "title": "苹果自助维修商店更新：妙控配件、PROLED XDR MacBook Pro 等上线维修备件",
+      "link": "https://www.ithome.com/1/038/963.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:28:37+00:00",
+      "summary": "IT之家 12 月 9 日消息，苹果当地时间 12 月 8 日更新了其自助维修商店（Self Service Repair Store），为多款产品新增了零部件和维修工具。此次更新涵盖了妙控键盘、妙控板等外设，以及 A20 iPad mini、配备 PROLED XDR 显示屏的 MacBook Pro 和 M6 14 英寸 MacBook Pro。一直以来，苹果在可维修性方面备受诟病的一点是，公",
+      "fetched_at": "2026-12-09T00:02:18.184361+00:00"
+    },
+    {
+      "id": "da637f8698a3080b",
+      "title": "无需 XBOX 主机：玩家可在部分三星电视上云端畅玩《GTA6》游戏",
+      "link": "https://www.ithome.com/1/038/962.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:22:44+00:00",
+      "summary": "IT之家 12 月 9 日消息，微软 XBOX 首席执行官阿莎 · 夏尔马（Asha Sharma）今天（12 月 9 日）在 X 平台发布推文，确认拥有《侠盗猎车手 VI》（GTA 6）游戏的数字版授权的玩家不需要游戏主机，可以在支持的三星电视上直接串流游玩。科技媒体 Windows Central 指出，玩家此前想要云端游玩《GTA 6》游戏，需要一台 XBOX Series S|X，或者已经",
+      "fetched_at": "2026-12-09T00:02:18.184403+00:00"
+    },
+    {
+      "id": "0498fce59e533e3e",
+      "title": "IT早报 1209：小米汽车 Ultra 年度之夜定档 12 月 26 日；国内首个智驾险在京试点落地；用户拒升 Win11 后 Win10 弹窗引导升级硬件...",
+      "link": "https://www.ithome.com/1/038/961.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:22:18+00:00",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 9 日星期三，今天的重要科技资讯有：1. 2026 年小米汽车“Ultra 年度之夜”定档 12 月 26 日@小米汽车 官微 12 月 8 日上午宣布，2026 年小米汽车“Ultra 年度之夜”将在 12 月 26 日于上海国际赛车场正式启动。&gt;&gt; 查看详情2. 国内首个智驾险在北京试点落地：首批覆盖小米、理想、赛力斯等八家",
+      "fetched_at": "2026-12-09T00:02:18.184534+00:00"
+    },
+    {
+      "id": "6faf284b49a1c85d",
+      "title": "【钛晨报】16部门印发通知，部署开展服务业发展促就业行动；马斯克：SpaceX有望在2028年载人登月，未来五至六年内星舰将登陆火星；东山精密：拟51亿元投建总部及光电集群项目",
+      "link": "https://www.tmtpost.com/8233510.html",
+      "source_id": "tmtpost",
+      "source_name": "钛媒体",
+      "category": "finance",
+      "published_at": "2026-12-08T23:20:00+00:00",
+      "summary": "字节跳动组织调整，打造以产品技术驱动的职能型组织；阿里发布新一代视频大模型HappyWan；蚂蚁整合灵光阿宝，加码个人智能体；Anthropic和OpenAI被曝发现椭圆曲线密码学漏洞；雀巢公司疑似遭网络攻击和勒索；英伟达股东就黄仁勋复职起诉董事会；工信部：要加快建设全球领先的信息基础设施体系，推进卫星互联网与地面网络等深度融合；消费品国家标准升级方案发布，以标准提振消费；五部门：科学布局加工产能",
+      "fetched_at": "2026-12-09T00:02:20.503092+00:00"
+    },
+    {
+      "id": "ad567913c718172c",
+      "title": "英国青少年社媒禁令将涵盖 200 个平台，若想豁免就得移除“成瘾”功能",
+      "link": "https://www.ithome.com/1/038/960.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:15:35+00:00",
+      "summary": "IT之家 12 月 9 日消息，据路透社报道，英国计划禁止未满 16 岁人群使用社交媒体，涉及的平台或将涵盖 TikTok 到 Pinterest，数量多达 200 个。当地时间 7 日，英国政府表示，如果企业删除被认定有害于儿童的功能，就可以不受禁令限制。这项禁令定于 2027 年 5 月生效，监管重点将放在无限滚动、成瘾性算法以及用户之间的联系等功能上，而非直接公布受影响的企业名单。预计纳入禁",
+      "fetched_at": "2026-12-09T00:02:18.184572+00:00"
+    },
+    {
+      "id": "3f117d96b110ada6",
+      "title": "彭博：苹果计划 2027 年推出带机械臂的高端 HomeView，有望 WWDC 亮相",
+      "link": "https://www.ithome.com/1/038/959.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:14:26+00:00",
+      "summary": "IT之家 12 月 9 日消息，据彭博社当地时间 12 月 8 日报道，苹果计划在 2027 年发布一款配备机械臂的 HomeView 新版本。如果苹果能达成开发目标并解决软硬件问题，该产品最早可能在 WWDC（苹果全球开发者大会）上亮相，并有望在年底前正式发售。这款桌面机器人将是 HomeView 的高端版本，配备约 9 英寸显示屏，并带有一个可随需移动屏幕的机械臂。该机械臂支持垂直和水平移动，",
+      "fetched_at": "2026-12-09T00:02:18.184610+00:00"
+    },
+    {
+      "id": "d34a96de86ce3c08",
+      "title": "摩托罗拉首款宽折叠手机 Razr Flex 27 宣传图曝光，支持手写笔",
+      "link": "https://www.ithome.com/1/038/958.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:08:41+00:00",
+      "summary": "IT之家 12 月 9 日消息，消息源 @_evanblass_ 昨日（12 月 8 日）在 X 平台发布推文，分享了一组疑似官方的宣传图，再次展示了摩托罗拉首款宽折叠手机 Razr Flex 27。外观方面，根据曝光的宣传图，这款手机背面是布面质感，摄像头模组呈药丸形。最大的亮点是主屏支持手写笔，用户可以记笔记、画画。其中一张图展示了手机半折叠立在桌面的样子，可用于拍照、录像和自拍。在尺寸方面，",
+      "fetched_at": "2026-12-09T00:02:18.184638+00:00"
+    },
+    {
+      "id": "33c54a0c85e8279f",
+      "title": "Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录",
+      "link": "https://www.ithome.com/1/038/957.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T23:05:00+00:00",
+      "summary": "IT之家 12 月 9 日消息，受内存及其他零部件价格上涨的影响，全球智能手机市场增速放缓。这迫使手机厂商提高产品售价并下调销售目标。在这一背景下，硬件制造商 Nothing 正通过推出其首款 AI 设备来丰富产品线：这是一款售价 199 美元（IT之家注：现汇率约合 1,329 元人民币）的耳机，具备会议录音和转录功能。该公司首席执行官 Carl Pei 在简报会上表示，Nothing 希望为“",
+      "fetched_at": "2026-12-09T00:02:18.184707+00:00"
+    },
+    {
+      "id": "b7bfe328edab7893",
+      "title": "运营 17 年，音乐视频平台 Vevo 宣布将于 2027 年关停",
+      "link": "https://www.ithome.com/1/038/956.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T22:55:24+00:00",
+      "summary": "IT之家 12 月 9 日消息，当地时间周二，音乐视频平台 Vevo 宣布将于 2027 年停止运营。Vevo 最广为人知的业务是代表各大唱片公司及其艺人分发音乐视频。该公司表示，艺人的音乐视频将继续通过其官方 YouTube 频道供观众观看。Vevo 在一封邮件新闻稿中写道：“Vevo 将逐步停止运营，销售和视频业务的过渡工作将在 2027 年第一季度分阶段进行。”据IT之家了解，Vevo 成立",
+      "fetched_at": "2026-12-09T00:02:18.184735+00:00"
+    },
+    {
+      "id": "bc1b2320a88ecb27",
+      "title": "新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88%",
+      "link": "https://www.ithome.com/1/038/953.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T22:48:43+00:00",
+      "summary": "IT之家 12 月 9 日消息，新思科技今日发布 2026 财年（2025 年 11 月 1 日～2026 年 10 月 31 日）全年及第四财季（2026 年 8 月 1 日～2026 年 10 月 31 日）报告：2026 财年全年营业总收入：97.74 亿美元（IT之家注：现汇率约合 652.87 亿元人民币），同比增长 38.56%毛利润：71.58 亿美元（现汇率约合 478.16 亿元",
+      "fetched_at": "2026-12-09T00:02:18.184856+00:00"
+    },
+    {
+      "id": "9d9988b25902805e",
+      "title": "Anthropic 收紧安全策略，禁止用户利用 Claude 研究通用加密标准的漏洞",
+      "link": "https://www.ithome.com/1/038/955.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T22:47:21+00:00",
+      "summary": "IT之家 12 月 9 日消息，随着外界对 AI 可能被武器化的担忧不断加剧，Anthropic 已决定禁止用户使用 Claude 来研究广泛使用的加密标准中的漏洞。该公司当地时间周二表示，新的安全护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 模型中生效，并将适用于所有用户。这一禁令甚至会覆盖参与 Anthropic 网络验证计划的用户，这是一个由经过验证的顶尖安全专家",
+      "fetched_at": "2026-12-09T00:02:18.184885+00:00"
+    },
+    {
+      "id": "bdfc9765aa1a7d66",
+      "title": "OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机",
+      "link": "https://www.ithome.com/1/038/954.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T22:38:37+00:00",
+      "summary": "IT之家 12 月 9 日消息，OpenAI 昨日（12 月 8 日）发布博文，介绍其在关键软件漏洞协调响应方面的做法。IT之家援引博文介绍，Searchlight Cyber 研究团队的 Adam Kues 借助 Codex 和 OpenAI 的 Daybreak 模型，在 Windows 平台的 .NET 中发现一个严重漏洞，代号 NemesIIS。该漏洞涉及 Microsoft Exchan",
+      "fetched_at": "2026-12-09T00:02:18.184979+00:00"
+    },
+    {
+      "id": "f7728a4ba1b94920",
+      "title": "谷歌发布 Nano Banana 3 图像模型：精准创作控制、支持分层编辑",
+      "link": "https://www.ithome.com/1/038/949.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T17:16:49+00:00",
+      "summary": "IT之家 12 月 9 日消息，当地时间 12 月 8 日，谷歌正式推出了新一代图像模型 Nano Banana 3，主打更精细的创作控制能力，针对过去一年用户反馈的痛点进行了多项改进，包括更细粒度的编辑控制、透明背景输出、可靠的角色一致性以及高质量的多轮编辑能力。Nano Banana 3 支持用户逐步调整、构建和优化作品：在不破坏海报版式的前提下更换标题、移动产品时自动匹配光照、使用十六进制色",
+      "fetched_at": "2026-12-09T00:02:18.185057+00:00"
+    },
+    {
+      "id": "e19ac1ffccac7001",
+      "title": "微软 AI 掌门人紧急发声：别让 AI 跑得比人类法律还快",
+      "link": "https://www.ithome.com/1/038/947.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-08T16:00:35+00:00",
+      "summary": "IT之家 12 月 9 日消息，微软 AI 部门负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）昨日（12 月 8 日）撰文称，2027 年各国政府需要通过立法界定人工智能发展的“安全边界”。苏莱曼称 AI 的发展速度已经明显快于治理体系，我们不能允许技术加速超越人类控制与民主进程。行业标准是良好的第一步，但仅靠行业标准远远不够。微软总裁布拉德 · 史密斯（Brad Smith）同日",
+      "fetched_at": "2026-12-09T00:02:18.184937+00:00"
+    },
     {
       "id": "b7436c36ca3bce90",
       "title": "微软服务故障导致用户转向开源办公软件项目，LibreOffice 11 月下载量与捐款数双创新高",
@@ -5544,17 +5753,6 @@
       "published_at": "2026-12-02T00:56:16+00:00",
       "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
       "fetched_at": "2026-12-02T15:34:47.697460+00:00"
-    },
-    {
-      "id": "d9651dad754581cb",
-      "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
-      "link": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source_id": "ifanr",
-      "source_name": "爱范儿",
-      "category": "tech",
-      "published_at": "2026-12-01T23:51:55+00:00",
-      "summary": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨 · 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高 · 小米 18 Fold 涨价 1000 元，起售价调至 11999 元#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "fetched_at": "2026-12-02T15:34:36.215981+00:00"
     }
   ]
 }
