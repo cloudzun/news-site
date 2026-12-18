@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T16:10:09.552483+00:00",
-  "count": 552,
+  "generated_at": "2026-12-18T21:04:02.445000+00:00",
+  "count": 555,
   "sources": [
     {
       "id": "36kr",
@@ -34,6 +34,39 @@
     }
   ],
   "items": [
+    {
+      "id": "30dd089c7018698e",
+      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+      "link": "https://www.ithome.com/1/044/345.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-18T16:46:18+00:00",
+      "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。该模型定价与上下文配置如下：输入：每百万 Tokens 1.5 美元（IT之家注：现汇率约合 10.1 元人民币）输出：每百万 Tokens 7.5 美元（现汇率约合 50.3 元人民币）Gemini Helium 拥有 100 万 Tok",
+      "fetched_at": "2026-12-18T21:03:54.392026+00:00"
+    },
+    {
+      "id": "0a0c9f610f87c13d",
+      "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
+      "link": "https://www.ithome.com/1/044/344.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-18T16:05:11+00:00",
+      "summary": "IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。领取链接：《速速上菜！》IT之家附《速速上菜！》游戏简介：快拉上你的“最佳损友”来《速速上菜》开餐厅啦！速速上菜！将混乱厨房和餐厅管理的元素与战略规划和发展相结合，使玩家得以烹饪出一道独一无二又有趣的 Roguelite 菜肴。最多可供四名玩家白手起家打造并经营餐厅，体验包括选择餐盘",
+      "fetched_at": "2026-12-18T21:03:54.392058+00:00"
+    },
+    {
+      "id": "8f72ad0c6ef45b93",
+      "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
+      "link": "https://www.ithome.com/1/044/343.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-18T16:01:03+00:00",
+      "summary": "IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下：HarmonyOS 版本API 版本设备量占比7.0.0包含 26.0.0 及 26.0.190.19%6.1.06.1",
+      "fetched_at": "2026-12-18T21:03:54.392100+00:00"
+    },
     {
       "id": "bee93d1cc50775be",
       "title": "用 AI 不丢人，把 AI 藏起来才蠢",
