@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T20:12:14.439456+00:00",
-  "count": 609,
+  "generated_at": "2026-12-19T23:50:25.521201+00:00",
+  "count": 620,
   "sources": [
     {
       "id": "36kr",
@@ -35,6 +35,160 @@
   ],
   "items": [
     {
+      "id": "35b1e6364fa916f6",
+      "title": "微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁",
+      "link": "https://www.ithome.com/1/044/648.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:38:30+00:00",
+      "summary": "IT之家 12 月 20 日消息，综合路透社及福克斯新闻报道，美国司法部于当地时间周三证实，一个正在逐步淘汰的旧版紧急警报系统遭到黑客入侵，目前已经将该系统关闭。据报道，安全研究机构 Gambit Security 最先发现此次入侵事件，攻击者在使用一款名为 ARTEX 的 AI 测试工具时，意外将相关日志暴露在互联网上。这些日志显示，攻击者可能访问了包含政府雇员电话号码和短信内容的数据库。不过，",
+      "fetched_at": "2026-12-19T23:50:15.197178+00:00"
+    },
+    {
+      "id": "9042506a5674d70b",
+      "title": "卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年",
+      "link": "https://www.ithome.com/1/044/647.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:36:04+00:00",
+      "summary": "IT之家 12 月 20 日消息，距离上一部正传作品问世整整 20 年后，《鬼武者》系列终于凭借《鬼武者：剑之道》迎来了正统续作。目前，该作销量已突破 200 万份，这对卡普空以及《鬼武者》系列未来的发展而言，无疑都是好消息。如今，卡普空也透露了对该系列未来的设想，《鬼武者》有望迎来更多新作。在接受 GamesRadar 采访时，《鬼武者：剑之道》游戏总监二瓶贤（Satoru Nihei）和制作人",
+      "fetched_at": "2026-12-19T23:50:15.197209+00:00"
+    },
+    {
+      "id": "687dab4aae84318f",
+      "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+      "link": "https://www.ithome.com/1/044/646.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:30:11+00:00",
+      "summary": "IT之家 12 月 20 日消息，据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。围绕 AI 模型训练使用受版权保护的内容这一问题，版权所有者已发起数十起诉讼，而本案是首起由新闻机构针对 AI 训练提起的集体诉讼。如果法院批准其集体诉讼资格，多家媒体的索赔请求有望合并审理，赔偿金额也可",
+      "fetched_at": "2026-12-19T23:50:15.197236+00:00"
+    },
+    {
+      "id": "6a41145e8c42cf90",
+      "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+      "link": "https://www.ithome.com/1/044/645.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:28:25+00:00",
+      "summary": "IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthropic 技术的 AI 初创公司、投资者和研究人员不满。批评者认为，Anthropic 此举可能损害市场竞争，并质疑相关限制能否真正提升 AI 安全性。投资人 Sar",
+      "fetched_at": "2026-12-19T23:50:15.197258+00:00"
+    },
+    {
+      "id": "15d9b256e9673668",
+      "title": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布...",
+      "link": "https://www.ithome.com/1/044/644.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:28:03+00:00",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 20 日星期日，今天的重要科技资讯有：1. 尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布：结构强度设计存在问题，断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。&gt;&gt; 查看详情2. 顺丰同城回应“王自如团",
+      "fetched_at": "2026-12-19T23:50:15.197365+00:00"
+    },
+    {
+      "id": "8fddf8d8ec02576a",
+      "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+      "link": "https://www.ithome.com/1/044/643.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:24:06+00:00",
+      "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今，谷歌旗下 AI 实验室 DeepMind 的一名核心成员也加入了呼吁放缓 AI 研发步伐的行列。尼尔 · 南达（Neel Nanda）此前是 DeepMind 可解释性研究团队的成员，该团队主要研究 AI 模型的“思维”机制，目标之一是在 AI ",
+      "fetched_at": "2026-12-19T23:50:15.197397+00:00"
+    },
+    {
+      "id": "50cd3d8fb2a979c2",
+      "title": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
+      "link": "https://www.ithome.com/1/044/642.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:22:21+00:00",
+      "summary": "IT之家 12 月 20 日消息，智能家居厂商 Shelly 发布公告，称其云端服务 Shelly Cloud 遭遇网络攻击，攻击者可能获取了用户电子邮箱地址以及 Shelly 设备的 IP 地址。▲ Shelly 的摄像头产品综合 Shelly 安全通报，一名身份不明的攻击者于 2026 年 12 月 17 日侵入了公司部分 IT 基础设施，相关设施用于运行 Shelly Cloud 云服务。公",
+      "fetched_at": "2026-12-19T23:50:15.197420+00:00"
+    },
+    {
+      "id": "5a59c114f5a87121",
+      "title": "魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS",
+      "link": "https://www.ithome.com/1/044/641.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:21:46+00:00",
+      "summary": "IT之家 12 月 20 日消息，魅族新设备近日完成入网，相关页面显示其支持 5G。前星纪魅族中国区 CMO 万志强回应称，新机为魅族小方块，5G Powered by FlymeAIOS，快量产了。参考IT之家此前报道，在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相。据介绍，魅族 AI 小方块概念机搭载基于原生 AI 的 Flyme AIOS，通过深度融",
+      "fetched_at": "2026-12-19T23:50:15.197443+00:00"
+    },
+    {
+      "id": "abb5f3fc6a74dede",
+      "title": "买断版也逃不过：微软停用 Office 2016 在线视频插入功能",
+      "link": "https://www.ithome.com/1/044/640.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:15:44+00:00",
+      "summary": "IT之家 12 月 20 日消息，尽管微软目前主推 Microsoft 365 办公套件，但仍有不少旧版 Office 在使用中，其中就包括将于本月底结束支持的 Office Online Server（OOS）。如今，微软又宣布将停用 Office 2016 的一项功能，此举可能会促使部分用户考虑升级。此次被砍掉的是买断版 Office 2016 中 Word 2016 和 PowerPoint",
+      "fetched_at": "2026-12-19T23:50:15.197468+00:00"
+    },
+    {
+      "id": "1cf24afb15e31d3f",
+      "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
+      "link": "https://www.ithome.com/1/044/639.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:11:04+00:00",
+      "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。根据披露文件，Michael Rejent 称 SMART 系统给出的建议经常与当地资深专业人员的判断相矛盾，导致一线空管人员难以判断应该采纳哪种方案，并增加了工作中的困惑。R",
+      "fetched_at": "2026-12-19T23:50:15.197487+00:00"
+    },
+    {
+      "id": "acdbd3e27a31c76c",
+      "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+      "link": "https://www.ithome.com/1/044/638.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:07:05+00:00",
+      "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K-",
+      "fetched_at": "2026-12-19T23:50:15.197516+00:00"
+    },
+    {
+      "id": "4b888c1213bc7908",
+      "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
+      "link": "https://www.ithome.com/1/044/637.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T23:00:44+00:00",
+      "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。据介绍，Open",
+      "fetched_at": "2026-12-19T23:50:15.197544+00:00"
+    },
+    {
+      "id": "54e60c5af6cb7033",
+      "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
+      "link": "https://www.ithome.com/1/044/636.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T22:54:01+00:00",
+      "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。Reddit 用户 Pizzapplepine 当地",
+      "fetched_at": "2026-12-19T23:50:15.197578+00:00"
+    },
+    {
+      "id": "20668610783f5692",
+      "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+      "link": "https://www.ithome.com/1/044/635.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-19T22:49:10+00:00",
+      "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。苹果在招聘介绍中表示，入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供",
+      "fetched_at": "2026-12-19T23:50:15.197601+00:00"
+    },
+    {
       "id": "a40f2f50ad933399",
       "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
       "link": "https://www.ithome.com/1/044/633.htm",
@@ -43,7 +197,7 @@
       "category": "tech",
       "published_at": "2026-12-19T16:05:13+00:00",
       "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》，限免截至 12 月 21 日 0:00。领取链接：《1000xRESIST》IT之家附《1000xRESIST》游戏简介：《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Watcher），始终尽职尽责地侍奉着“全母”（AL",
-      "fetched_at": "2026-12-19T20:11:59.226630+00:00"
+      "fetched_at": "2026-12-19T23:50:15.197613+00:00"
     },
     {
       "id": "d707f2d319adb09f",
@@ -6699,39 +6853,6 @@
       "published_at": "2026-12-12T23:50:43+00:00",
       "summary": "腾讯济安价值100指数旨在发掘市场中的价值低估个股组合，形成“黑马”指数。该指数既可以作为基金指数化投资标的，又可以作为普通投资者的“股票池”。腾安价值100指数成份股全部公开，普通投资者也可以参考。",
       "fetched_at": "2026-12-13T08:29:43.976874+00:00"
-    },
-    {
-      "id": "24c994beca4bf5ca",
-      "title": "A股牛市六阶段：从启动到退潮的时间结构、技术特征与风险监控",
-      "link": "https://www.tmtpost.com/8238498.html",
-      "source_id": "tmtpost",
-      "source_name": "钛媒体",
-      "category": "finance",
-      "published_at": "2026-12-12T23:49:44+00:00",
-      "summary": "指数是权重与情绪合成的结果，盈利是滞后披露的事实，估值是资金价格的倒数。任何单一维度，都不足以定位一轮行情所处的位置。",
-      "fetched_at": "2026-12-13T08:29:43.976881+00:00"
-    },
-    {
-      "id": "8936fd41736969c4",
-      "title": "价值判断：跌停板的机会与风险（12月11日）｜上市公司观察",
-      "link": "https://www.tmtpost.com/8238491.html",
-      "source_id": "tmtpost",
-      "source_name": "钛媒体",
-      "category": "finance",
-      "published_at": "2026-12-12T23:49:27+00:00",
-      "summary": "本期3只标的均为首次跌停且处溢价一端：捷荣技术三大热门概念被公司公告澄清占比极低、基于济安定价溢价291.21%，东方海洋主业亏损与治理不确定、溢价75.37%，拓维信息AI与鸿蒙业务尚未形成规模、溢价69.87%。",
-      "fetched_at": "2026-12-13T08:29:43.976889+00:00"
-    },
-    {
-      "id": "647a6b51003c3bba",
-      "title": "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察",
-      "link": "https://www.tmtpost.com/8238483.html",
-      "source_id": "tmtpost",
-      "source_name": "钛媒体",
-      "category": "finance",
-      "published_at": "2026-12-12T23:49:12+00:00",
-      "summary": "本期4只标的分处估值两端：九安医疗首板、按济安定价折价68.16%；西安饮食5连板、电子城2连板、冰山冷热2连板3只标的处溢价一端，分别溢价135.57%、127.27%与68.72%。",
-      "fetched_at": "2026-12-13T08:29:43.976897+00:00"
     }
   ]
 }
