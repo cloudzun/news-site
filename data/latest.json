@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T10:44:04.340277+00:00",
-  "count": 662,
+  "generated_at": "2026-12-20T16:04:18.943576+00:00",
+  "count": 661,
   "sources": [
     {
       "id": "36kr",
@@ -7304,17 +7304,6 @@
       "published_at": "2026-12-13T22:39:48+00:00",
       "summary": "IT之家 12 月 14 日消息，据外媒 Insider-Gaming 报道，Battlestate Games 于 12 月 13 日在发布公告，称将暂时关闭《逃离塔科夫》游戏服务器进行维护，原计划停机时间为 6 小时。在停机 6 小时后，如今 Battlestate Games 重新发文，称维护时间将被“无限期延长”。目前官方尚未公布服务器重新开放的具体时间，并对停机给玩家带来的不便表示歉意，",
       "fetched_at": "2026-12-14T00:45:16.820156+00:00"
-    },
-    {
-      "id": "26c886c118be94ce",
-      "title": "乐元素 UE5 侦探开放世界《白银之城》今日公测，登陆 PC、PS5 与移动平台",
-      "link": "https://www.ithome.com/1/041/263.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-13T16:00:00+00:00",
-      "summary": "IT之家 12 月 14 日消息，乐元素旗下基于虚幻引擎 5 打造的二次元大世界动作 RPG《白银之城》今日正式开启全球公测，登陆 PC、PlayStation 5、安卓和 iOS 平台。配置需求方面，iOS 版推荐使用 iPhone 15 Pro 或搭载 A17 同等级芯片及以上的 iPad，内存要求 8GB 及以上；最低要求为 iOS 16，设备为 iPhone 13 Pro 或搭载 A15 ",
-      "fetched_at": "2026-12-14T00:45:16.820223+00:00"
     }
   ]
 }
