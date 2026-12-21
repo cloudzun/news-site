@@ -1,7 +1,128 @@
 {
   "date": "2026-12-21",
-  "count": 692,
+  "count": 698,
   "items": [
+    {
+      "id": "b2fbf53611dc60d7",
+      "title": "苹果 macOS 27.3.1 正式版发布",
+      "link": "https://www.ithome.com/1/045/424.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T19:08:34+00:00",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史： 2026-12-16",
+      "fetched_at": "2026-12-21T22:30:49.958701+00:00"
+    },
+    {
+      "id": "1b03ab8c62fcd687",
+      "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
+      "link": "https://www.ithome.com/1/045/423.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T19:08:33+00:00",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS ",
+      "fetched_at": "2026-12-21T22:30:49.958766+00:00"
+    },
+    {
+      "id": "01cfc5c3f2c0a7f9",
+      "title": "苹果 iPadOS 17.7.12 正式版发布",
+      "link": "https://www.ithome.com/1/045/422.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T19:07:13+00:00",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 17 发布历史： 2026-05-12：iPad",
+      "fetched_at": "2026-12-21T22:30:49.958889+00:00"
+    },
+    {
+      "id": "7b1ba2d031cc6086",
+      "title": "苹果 iOS/iPadOS 18.7.13 正式版发布",
+      "link": "https://www.ithome.com/1/045/421.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T19:07:13+00:00",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadO",
+      "fetched_at": "2026-12-21T22:30:49.959026+00:00"
+    },
+    {
+      "id": "4fed37c1e7648f13",
+      "title": "苹果 iPadOS 26.7.5 正式版发布",
+      "link": "https://www.ithome.com/1/045/420.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T19:07:12+00:00",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 26 发布历史： 2026-12-08：iPadOS",
+      "fetched_at": "2026-12-21T22:30:49.959135+00:00"
+    },
+    {
+      "id": "a0a1eef8aec9f771",
+      "title": "苹果 watchOS 27.3.1 正式版发布",
+      "link": "https://www.ithome.com/1/045/419.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T19:07:12+00:00",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 watchOS 27 发布历史：",
+      "fetched_at": "2026-12-21T22:30:49.959191+00:00"
+    },
+    {
+      "id": "7e7eb06cb10dfc44",
+      "title": "苹果 visionOS 27.3.1 正式版发布",
+      "link": "https://www.ithome.com/1/045/418.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T19:07:11+00:00",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史",
+      "fetched_at": "2026-12-21T22:30:49.959247+00:00"
+    },
+    {
+      "id": "8c754e5ee8cd5428",
+      "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+      "link": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source_id": "ifanr",
+      "source_name": "爱范儿",
+      "category": "tech",
+      "published_at": "2026-12-21T17:07:13+00:00",
+      "summary": "爱情、诗歌与纪念#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "fetched_at": "2026-12-21T22:30:49.363275+00:00"
+    },
+    {
+      "id": "85d376828e38d546",
+      "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+      "link": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source_id": "ifanr",
+      "source_name": "爱范儿",
+      "category": "tech",
+      "published_at": "2026-12-21T16:45:56+00:00",
+      "summary": "什么叫机械降神，这就叫机械降神#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "fetched_at": "2026-12-21T22:30:49.363301+00:00"
+    },
+    {
+      "id": "328091b11b43a65b",
+      "title": "Epic 喜加一：《我地麻》游戏免费领取",
+      "link": "https://www.ithome.com/1/045/416.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T16:05:23+00:00",
+      "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》，限免截至 12 月 23 日 0:00。领取链接：《我在地府打麻将》IT之家附《我在地府打麻将》游戏简介：《我地麻》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳间大有不同 ",
+      "fetched_at": "2026-12-21T22:30:49.959282+00:00"
+    },
+    {
+      "id": "3286ec8bc06f6a8e",
+      "title": "今日冬至：岁首年近，寒冬交九之始",
+      "link": "https://www.ithome.com/1/045/415.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-21T16:01:12+00:00",
+      "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味着今天是北半球白昼最短的一天。对于南北半球来说：对北回归线或以北而言，日影往北最长者为冬至，日影往北最短者为夏至；对北回归线至赤道之间而言，日影往北最长者为冬至",
+      "fetched_at": "2026-12-21T22:30:49.959319+00:00"
+    },
     {
       "id": "7b4597df70dca5c5",
       "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
@@ -7558,61 +7679,6 @@
       "published_at": "2026-12-14T22:52:57+00:00",
       "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "fetched_at": "2026-12-15T12:34:45.745001+00:00"
-    },
-    {
-      "id": "075d1ae7a3c38d3a",
-      "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片",
-      "link": "https://www.ithome.com/1/041/809.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-14T15:18:58+00:00",
-      "summary": "IT之家 12 月 14 日消息，同德（Palit）今日发布旗下首款迷你主机。该产品采用英伟达 RTX Spark 芯片，预装 Windows 11 操作系统，面向开发者、内容创作者、游戏玩家及 AI 爱好者。据IT之家了解，这款迷你主机搭载英伟达 RTX Spark N1X 超级芯片，集成 20 核英伟达 Grace CPU 和 Blackwell 架构的 RTX GPU。FP4 AI 算力最高",
-      "fetched_at": "2026-12-14T15:30:56.713818+00:00"
-    },
-    {
-      "id": "b659799eb92fdf37",
-      "title": "快手可灵视频模型 Kling 4.5 Preview 发布：45 秒直出、新增样片模式，会员抢先体验",
-      "link": "https://www.ithome.com/1/041/808.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-14T15:11:09+00:00",
-      "summary": "IT之家 12 月 14 日消息，快手可灵 AI 今晚宣布，可灵视频模型 Kling 4.5 Preview 面向会员开放体验，并向部分企业客户与开发者开放 API 接入，同时支持 MCP 和 CLI 调用。 据介绍，Kling 4.5 Preview 的核心亮点如下：45 秒直出，理解与叙事能力进阶：一次最长生成 45 秒，铺垫、推进、转折都放得下。理解力也更强：16,000 token 的提示",
-      "fetched_at": "2026-12-14T15:30:56.713848+00:00"
-    },
-    {
-      "id": "3c68c8f633320664",
-      "title": "神牛 × vivo 联合研发：vivo S70 系列手机配套氙气闪柔小方灯 A3 亮相",
-      "link": "https://www.ithome.com/1/041/807.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-14T15:09:19+00:00",
-      "summary": "IT之家 12 月 14 日消息，神牛今天宣布联合 vivo 开发 A3 氙气闪柔小方灯。该产品专为 vivo S70 系列手机设计，可通过原生相机便捷操控。IT之家了解到，A3 氙气闪柔小方灯支持 TTL 自动闪光，并配备 3W 双色温 LED 柔光灯，兼顾照片和视频补光功能。同时，该产品结合 vivo 独家影像算法，可根据拍摄环境智能调节闪光输出，让用户轻松上手。其闪光指数 GN≈15，可为人",
-      "fetched_at": "2026-12-14T15:30:56.713865+00:00"
-    },
-    {
-      "id": "4fde77c738e5cc5d",
-      "title": "拉瑞安工作室新作：《神界》实机演示将于 2027 年 4 月公布",
-      "link": "https://www.ithome.com/1/041/806.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-14T15:03:33+00:00",
-      "summary": "IT之家 12 月 14 日消息，拉瑞安工作室今日宣布，《神界》游戏将在明年的 PAX East 游戏展首次公布实机演示，该展会将在 2027 年 4 月 22 日进行。IT之家注意到，《神界》最初亮相于 TGA 2025，后续拉瑞安承认本作概念设计阶段使用了生成式 AI，引发玩家争议。拉瑞安工作室随后表示，本作的概念图、对话文本创作将完全不使用 AI。今年 12 月初，拉瑞安首席执行官斯温 · ",
-      "fetched_at": "2026-12-14T15:30:56.713878+00:00"
-    },
-    {
-      "id": "b53bdf22f29caa93",
-      "title": "数字人民币身份 DCID 上线，即将分批向用户开放",
-      "link": "https://www.ithome.com/1/041/805.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-14T14:58:59+00:00",
-      "summary": "IT之家 12 月 14 日消息，“数字人民币运营管理中心”微信公众号今日宣布，数字人民币身份（Digital Currency Identity，简称 DCID）功能已在数字人民币 App 上线，即将分批向用户开放。据介绍，数字人民币运营管理中心联合业务运营机构推出基于数字人民币的身份服务 DCID，用户可在数字人民币 App 开通自己的 DCID 用于身份核验。DCID 基于分布式数字身份技术",
-      "fetched_at": "2026-12-14T15:30:56.713907+00:00"
     }
   ]
 }
