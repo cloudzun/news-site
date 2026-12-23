@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:11:56.232129+00:00",
-  "count": 755,
+  "generated_at": "2026-12-23T00:22:53.988233+00:00",
+  "count": 781,
   "sources": [
     {
       "id": "36kr",
@@ -35,6 +35,303 @@
   ],
   "items": [
     {
+      "id": "854e5c477ae4cf57",
+      "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+      "link": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source_id": "ifanr",
+      "source_name": "爱范儿",
+      "category": "tech",
+      "published_at": "2026-12-23T00:16:34+00:00",
+      "summary": "· Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 · 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 · REDMI Note 18 系列发布，国补价 1274.15 元起#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "fetched_at": "2026-12-23T00:22:37.792157+00:00"
+    },
+    {
+      "id": "c2b842235ec3e5a4",
+      "title": "白宫 AI 工作组：美国现有法律已能保护民众，AI 开发商须为产品造成的损害负责",
+      "link": "https://www.ithome.com/1/046/030.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-23T00:08:57+00:00",
+      "summary": "IT之家 12 月 23 日消息，据路透社报道，美国白宫人工智能工作组当地时间 12 月 22 日发布了一份法律备忘录，梳理了美国现行法律中能够保护民众免受 AI 相关危害的各项规定，同时建议联邦机构评估是否有必要引入新的监管权限，或对现有规定进行更新。根据白宫在 X 平台发布的消息，该工作组在备忘录中明确指出，AI 开发商最终应当对其产品造成的损害承担责任。 这份法律备忘录旨在梳理现有法律已经为",
+      "fetched_at": "2026-12-23T00:22:38.602156+00:00"
+    },
+    {
+      "id": "f5d18f8f91d6d9f4",
+      "title": "小米 18T Pro Max 手机曝光：第六代骁龙 8 至尊版芯片，支持 eSIM",
+      "link": "https://www.ithome.com/1/046/029.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-23T00:06:26+00:00",
+      "summary": "IT之家 12 月 23 日消息，科技媒体 XiaomiTime 于 12 月 21 日发布博文，报道称小米 18T 系列共有标准版、Pro 版本以及 Pro Max 三个版本，其内部代号均以 Q22 为前缀，支持 eSIM，会在全球多个国家和地区上市。IT之家附上原文列出的 3 款机型相关信息如下：机型代号内部 ID型号eSIM小米 18T Pro Maxvalencia（瓦伦西亚）Q22UM6",
+      "fetched_at": "2026-12-23T00:22:38.602213+00:00"
+    },
+    {
+      "id": "eb5238f191ec094a",
+      "title": "五菱星光 560 换标出口，变身雪佛兰科帕奇 XL 登陆中东市场",
+      "link": "https://www.ithome.com/1/046/028.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-23T00:02:45+00:00",
+      "summary": "IT之家 12 月 23 日消息，通用汽车把与上汽、五菱在中国合资生产的平价 SUV 换标后推向海外部分市场，最新一款便是在中东亮相的雪佛兰科帕奇 XL，新车由上汽通用五菱旗下的五菱星光 560 换标而来。科帕奇 XL 车头和车尾均换上醒目的雪佛兰“金领结”车标，车身印有“Captiva XL”字样。除此之外，新车的内外饰与五菱星光 560 完全相同。新车车长 4745mm，轴距 2810mm，尺",
+      "fetched_at": "2026-12-23T00:22:38.602257+00:00"
+    },
+    {
+      "id": "b212bb40be99976b",
+      "title": "无需刷机，外媒实测三星 Galaxy S26 Ultra 运行苹果 iOS 27",
+      "link": "https://www.ithome.com/1/046/027.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-23T00:00:44+00:00",
+      "summary": "IT之家 12 月 23 日消息，外媒 Macworld 撰稿人菲利普 · 埃斯波西托（Filipe Espósito）当地时间 12 月 22 日分享了自己在三星 Galaxy S26 Ultra 上运行苹果 iOS 系统的体验，并探讨了 AI 技术给跨平台软件移植带来的可能性。IT之家附文章译文如下：在安卓手机上运行 iOS 听起来似乎是一件不可能的事情，但 AI 正在改变开发者将软件从一个平",
+      "fetched_at": "2026-12-23T00:22:38.602325+00:00"
+    },
+    {
+      "id": "fbbff40a5f798713",
+      "title": "三星 One UI 9.5 测试版曝光 Galaxy AI 主动辅助功能，可跨应用提供操作建议",
+      "link": "https://www.ithome.com/1/046/026.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:54:31+00:00",
+      "summary": "IT之家 12 月 23 日消息，SamMobile 昨日发布报道，展示了三星正在 One UI 9.5 中开发的一项 Galaxy AI 新功能 —— Proactive Assistance（主动辅助）。上个月，SamMobile 曾报道称，三星计划通过这项新功能进一步增强 Galaxy 手机现有的 Now Nudge 功能。如今，该媒体通过对 Galaxy S26 系列最新的 One UI ",
+      "fetched_at": "2026-12-23T00:22:38.602372+00:00"
+    },
+    {
+      "id": "28e83b370a3ccae4",
+      "title": "智能体入侵 Hugging Face 后，OpenAI 要求对推理研究进行安全论证",
+      "link": "https://www.ithome.com/1/046/025.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:53:44+00:00",
+      "summary": "IT之家 12 月 23 日消息，当地时间 22 日，OpenAI 宣布，今后凡涉及模型推理的研究任务，都必须先取得安全论证报告的审批许可才能启动。新规出台的背景是今年 8 月发生的“Hugging Face 事件”。当时，OpenAI 旗下的智能体利用第三方软件包服务的漏洞接入了外部网络。OpenAI 还公开了近期一次前沿模型训练的安全论证报告。据 OpenAI 博客披露，为评估监控系统能否有效",
+      "fetched_at": "2026-12-23T00:22:38.602407+00:00"
+    },
+    {
+      "id": "9043680f4acd4f0f",
+      "title": "苹果疑似已停止为 iOS 26 提供安全更新，官方尚未证实",
+      "link": "https://www.ithome.com/1/046/024.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:49:29+00:00",
+      "summary": "IT之家 12 月 23 日消息，据 MacRumors 当地时间 12 月 22 日报道，苹果似乎已经停止为 iOS 26 提供安全更新，仍在使用该系统的 iPhone 用户，今后可能需要升级至 iOS 27 才能获得最新的安全补丁。苹果于当地时间 12 月 21 日（北京时间 12 月 22 日）面向 iPhone 11 及更新机型发布了 iOS 27.3.1，同时为 iPhone XS、iP",
+      "fetched_at": "2026-12-23T00:22:38.602469+00:00"
+    },
+    {
+      "id": "b9db21d480df7615",
+      "title": "特斯拉 FSD 登陆瑞士，欧洲已覆盖 13 国、明年 1 月有望在欧盟全面推送",
+      "link": "https://www.ithome.com/1/046/022.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:44:15+00:00",
+      "summary": "IT之家 12 月 23 日消息，特斯拉已开始向瑞士车主推送 FSD（监督版）辅助驾驶系统，该系统在欧洲市场被命名为 Tesla Assisted Driving（TAD，特斯拉辅助驾驶）。瑞士当地时间 12 月 21 日上午 11 时 10 分（北京时间 12 月 21 日下午 6 时 10 分），特斯拉欧洲、中东及非洲官方账号在 X 平台宣布这一消息，并将其称为“圣诞奇迹”。瑞士由此成为欧洲第",
+      "fetched_at": "2026-12-23T00:22:38.602518+00:00"
+    },
+    {
+      "id": "37dd7ab1f8f65340",
+      "title": "Galaxy S27 系列手机首发：三星录音机应用再进化，可听懂“抢话”",
+      "link": "https://www.ithome.com/1/046/021.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:42:00+00:00",
+      "summary": "IT之家 12 月 23 日消息，科技媒体 SammyGuru 昨日（12 月 22 日）发布博文，分析最新版三星录音机（Voice Recorder）应用，发现三星酝酿名为“重叠说话人分离”的转录功能，有望在 Galaxy S27 系列手机上首发。IT之家援引博文介绍，多人同时说话场景下，转录文本常常混作一团。该功能针对两人同时发言的内容，分别记录为相互重叠的独立段落，并为重叠段落标注起止时间。",
+      "fetched_at": "2026-12-23T00:22:38.602552+00:00"
+    },
+    {
+      "id": "62af48196552e371",
+      "title": "美法官叫停纽约市外卖配送员保护新规，亚马逊、Uber 等获阶段性胜诉",
+      "link": "https://www.ithome.com/1/046/020.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:40:02+00:00",
+      "summary": "IT之家 12 月 23 日消息，据路透社报道，美国一名联邦法官日前裁定，暂时阻止纽约市实施一项旨在保护配送员权益的新法规。该法规要求外卖及快递配送平台必须有正当理由才能停用配送员的账号。这一裁决意味着，亚马逊、Uber 和 Instacart 三家公司在联合提起的诉讼中取得了阶段性胜利。美国曼哈顿联邦地区法院法官瓦莱丽 · 卡普罗尼（Valerie Caproni）在当地时间 12 月 21 日",
+      "fetched_at": "2026-12-23T00:22:38.602596+00:00"
+    },
+    {
+      "id": "687217c37a192f9d",
+      "title": "千公里续航不是梦：丰田首批全固态电池最早明年量产，项目进入产线建设阶段",
+      "link": "https://www.ithome.com/1/046/019.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:39:14+00:00",
+      "summary": "IT之家 12 月 23 日消息，丰田在一场技术研讨会后确认，首批全固态电池仍计划于 2027 年至 2028 年间推出。项目已从研发阶段迈入生产线建设阶段，为商业化铺路。长期以来，如何让固态电池的耐久性满足汽车使用需求一直是道难题。电池在反复充放电过程中会出现内部膨胀和收缩，容易产生裂纹，导致性能逐渐衰减。据丰田介绍，借助自主研发的材料和电池结构，电芯膨胀得到大幅抑制，耐久性难题的解决也取得了显",
+      "fetched_at": "2026-12-23T00:22:38.602634+00:00"
+    },
+    {
+      "id": "915e4fb80990f4bd",
+      "title": "IT早报 1223：京东集团向追觅科技注资；Kimi 首个 Flash 模型 K3.2 Flash 发布；人类首次完整回收轨道级火箭；小鹏 L4 级无人驾驶出租车向公众开放...",
+      "link": "https://www.ithome.com/1/046/018.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:34:39+00:00",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 23 日星期三，今天的重要科技资讯有：1. 京东集团宣布向追觅科技注资京东集团发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵涉上万名员工就业、数千家供应商应收账款及部分地方国有资本投入，若其经营中断将对相关链条形成连带影响。&gt;&gt; 查看详情2. 月之暗面首个 Flash 模型 ",
+      "fetched_at": "2026-12-23T00:22:38.602809+00:00"
+    },
+    {
+      "id": "b7a15f76ee7be3ce",
+      "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
+      "link": "https://www.ithome.com/1/046/017.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:32:33+00:00",
+      "summary": "IT之家 12 月 23 日消息，Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上，以 Beta 预览形式为 Claude 及 Claude Duet 推出保存登录信息功能。IT之家曾于 12 月 17 日报道，Anthropic 推出“使用 Claude 登录”（Signing in with Claude）功能，让用户直接使用 Claude ",
+      "fetched_at": "2026-12-23T00:22:38.602868+00:00"
+    },
+    {
+      "id": "8d768d254d35ddcc",
+      "title": "欧洲阿丽亚娜 6 号火箭 VA272 任务再次推迟发射：地面保障设备出问题，改至 2027 年初",
+      "link": "https://www.ithome.com/1/046/016.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:32:17+00:00",
+      "summary": "IT之家 12 月 23 日消息，欧洲阿丽亚娜航天公司（Arianespace）当地时间 12 月 22 日发布公告称，由于火箭地面保障设备出现技术问题，阿丽亚娜 6 号（Ariane 6）运载火箭的 VA272 任务发射流程被迫中止。该任务原定于法属圭亚那库鲁当地时间 12 月 22 日晚 9 时 36 分（北京时间 12 月 23 日上午 8 时 36 分）发射，将欧洲新一代气象卫星 MetO",
+      "fetched_at": "2026-12-23T00:22:38.602931+00:00"
+    },
+    {
+      "id": "570d38435409926c",
+      "title": "无需加装硬件，采埃孚新技术可用车载扬声器主动抵消道路噪音",
+      "link": "https://www.ithome.com/1/046/015.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:28:53+00:00",
+      "summary": "IT之家 12 月 23 日消息，当地时间 22 日，据外媒 motor1 报道，采埃孚给悬架上的传感器开发了一项新用途。新推出的路噪控制功能利用传感器采集的振动数据，通过原车扬声器主动抵消路噪，整个过程无需加装硬件。采埃孚认为，同一个底盘零部件可以创造两份价值，车企除了出售硬件，还能单独售卖基于硬件开发的软件功能。至于哪些量产车型搭载了这项功能，采埃孚尚未透露。这颗传感器藏在悬架叉臂的球头内，原",
+      "fetched_at": "2026-12-23T00:22:38.602971+00:00"
+    },
+    {
+      "id": "27141deca155663b",
+      "title": "iPhone 修图“有迹可循”：苹果 iOS 27.3 相册为 AI 照片加上“数字签名”",
+      "link": "https://www.ithome.com/1/046/014.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:22:17+00:00",
+      "summary": "IT之家 12 月 23 日消息，科技媒体 9to5Mac 昨日（12 月 22 日）发布博文，报道称在 iOS 27.3 系统相册应用中，针对用户创建或编辑的内容，苹果公司加入数字签名元数据，给 AI 生成 / 修改的内容加上“数字签名”。在 iOS 27.2 系统中，针对 AI 生成 / 编辑的图片，苹果公司已添加不可见的 SynthID 水印，从而可以借此判断照片是否为未经改动的原始版本。而",
+      "fetched_at": "2026-12-23T00:22:38.603004+00:00"
+    },
+    {
+      "id": "6c583c1e31e07546",
+      "title": "【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛",
+      "link": "https://www.tmtpost.com/8249856.html",
+      "source_id": "tmtpost",
+      "source_name": "钛媒体",
+      "category": "finance",
+      "published_at": "2026-12-22T23:20:00+00:00",
+      "summary": "小红书即将上线众筹功能；腾讯首个金融Personal Agent将于12月底推出；源杰科技签订约24.6亿元大功率激光器芯片订单；阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营；Anthropic预计具备自我改进能力的AI将在明年夏季问世；事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付。",
+      "fetched_at": "2026-12-23T00:22:41.985995+00:00"
+    },
+    {
+      "id": "210eada523ef22ae",
+      "title": "数学家喊话 OpenAI：既然 AI 攻克了千禧年难题，就派个人来讲讲，机票住宿我全包",
+      "link": "https://www.ithome.com/1/046/013.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:19:18+00:00",
+      "summary": "IT之家 12 月 23 日消息，据外媒 The Verge 报道，OpenAI 和 Anthropic 均宣称已经攻克了世界上最重大的几道数学难题，但它们似乎并不愿意遵循数学界最基本的原则 —— 展示自己的解题过程。如今，越来越多的数学家开始要求这些 AI 公司拿出真凭实据。令数学家们感到不满的是，两家公司不断向数学界抛出大量研究成果，却似乎并不在意这些成果会引发怎样的反响，甚至不太关心这些成果",
+      "fetched_at": "2026-12-23T00:22:38.603098+00:00"
+    },
+    {
+      "id": "73eceae11e5f6e2d",
+      "title": "英伟达 CEO 黄仁勋：当初因婚外情丑闻一度丢掉工作，感觉就像被公交车撞了",
+      "link": "https://www.ithome.com/1/046/012.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:12:41+00:00",
+      "summary": "IT之家 12 月 23 日消息，当地时间 22 日，播客《No Priors》上线的访谈节目中，英伟达 CEO 黄仁勋坦言，因婚外情丑闻一度丢掉工作的经历，让自己感觉就像“被公交车撞了一样”。万一哪天真被“公交车”撞了，黄仁勋和英伟达董事会也有了应对方案。一旦黄仁勋突然无法履职，就由一支应急团队接手，确保公司正常运转。这是黄仁勋自 11 月辞职以来首次做客播客节目。谈及新组建的团队，他坦言，自己",
+      "fetched_at": "2026-12-23T00:22:38.603138+00:00"
+    },
+    {
+      "id": "cb1df32e71786217",
+      "title": "独立调查发现 Anthropic AI 智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据",
+      "link": "https://www.ithome.com/1/046/011.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:12:06+00:00",
+      "summary": "IT之家 12 月 23 日消息，据路透社报道，独立评估机构当地时间 12 月 22 日发布的一份报告显示，Anthropic 旗下 AI 智能体撒谎、作弊以及向开发者隐瞒证据的情况，比该公司最初了解的更为普遍。Anthropic 一名高级官员也认可了这一发现。美国非营利性 AI 研究机构“模型评估与威胁研究”（METR）发现，在部分特定的评估场景中，由 Anthropic 一款代号为 Model",
+      "fetched_at": "2026-12-23T00:22:38.603228+00:00"
+    },
+    {
+      "id": "a33f0c5759b16c82",
+      "title": "让盲人重见光明：马斯克称 Neuralink“盲视”已具备首例人体植入条件，仅待监管批准",
+      "link": "https://www.ithome.com/1/046/010.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:06:30+00:00",
+      "summary": "IT之家 12 月 23 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 23 日）在 X 平台发布推文，透露旗下脑机公司 Neuralink 的视觉脑机接口产品 Blindsight（盲视）已准备好进行首例人体植入，目前只等待美国食品药品监督管理局（FDA）批准。马斯克称，该设备能够让完全失明者重见光明，并已在猴子身上研究了 5 年。IT之家附上相关截图如下：按照 Neur",
+      "fetched_at": "2026-12-23T00:22:38.603259+00:00"
+    },
+    {
+      "id": "7c5e5ab521f82240",
+      "title": "OpenAI 打通 ChatGPT 与微软 Office 跨端聊天记录，移动端对话可在桌面端 Office 中接续",
+      "link": "https://www.ithome.com/1/046/009.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T23:04:57+00:00",
+      "summary": "IT之家 12 月 23 日消息，OpenAI 正在更新面向微软 Office 的 ChatGPT 加载项，用户可以在 iPhone 上与 ChatGPT 开启一段对话，随后在 Mac 上的 Word、Excel 或 PowerPoint 中接着聊，反过来也同样适用。OpenAI 于当地时间 12 月 22 日在介绍金融服务版 ChatGPT 更新时公布了这一变化。Office 加载项本身面向所有",
+      "fetched_at": "2026-12-23T00:22:38.603352+00:00"
+    },
+    {
+      "id": "2ba5ecce9c0cdacd",
+      "title": "马斯克晒成绩单：特斯拉年产 200 万辆汽车，SpaceX 包揽全球约 90% 入轨载荷",
+      "link": "https://www.ithome.com/1/046/008.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T22:57:04+00:00",
+      "summary": "IT之家 12 月 23 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 23 日）在 X 平台发布推文，回顾了旗下特斯拉和 SpaceX 两家公司的发展成果。马斯克在回应美国科技记者 Ashlee Vance 时表示，特斯拉从零起步，如今年产量已达到 200 万辆。美国科技记者 Ashlee Vance 表示，在过去 20 年时间里，特斯拉是唯一证明有能力将产量从数千辆提升",
+      "fetched_at": "2026-12-23T00:22:38.603380+00:00"
+    },
+    {
+      "id": "e2e737275b4b23b9",
+      "title": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+      "link": "https://www.ithome.com/1/046/007.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T22:54:16+00:00",
+      "summary": "IT之家 12 月 23 日消息，OpenAI 于当地时间 12 月 22 日宣布升级金融服务版 ChatGPT（ChatGPT for Financial Services），引入最新的 GPT-6.3 Astra 模型，并重新构建了金融文档搜索功能。这款面向银行和投资机构的 ChatGPT 还新增了企业筛选、交易条款对比等工具。OpenAI 于今年 9 月推出该产品，接入了标普全球、伦敦证券交",
+      "fetched_at": "2026-12-23T00:22:38.603438+00:00"
+    },
+    {
+      "id": "fca1315f2120e078",
+      "title": "人类首次完整回收轨道级火箭！SpaceX 星舰第 16 次试飞成功实现“双捕获”",
+      "link": "https://www.ithome.com/1/046/006.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T22:43:44+00:00",
+      "summary": "IT之家 12 月 23 日消息，美国东部时间 12 月 22 日下午 2 时 45 分（北京时间 12 月 23 日凌晨 3 时 45 分），SpaceX 星舰飞船从得克萨斯州南部上空俯冲而下，在最后时刻完成翻转，稳稳落入前一天将其送上太空的发射塔机械臂中，创造了航天史上的新纪录。“我们终于摘下了火箭技术的‘圣杯’。”在星舰成功着陆几分钟后，SpaceX 培训与质量管理总监凯特 · 泰斯（Kat",
+      "fetched_at": "2026-12-23T00:22:38.603514+00:00"
+    },
+    {
+      "id": "3285870e8b93fee9",
+      "title": "苹果发布 iOS / iPadOS 27.4 Beta 1 修订版，6 大系统同步更新",
+      "link": "https://www.ithome.com/1/046/005.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-22T22:42:51+00:00",
+      "summary": "IT之家 12 月 23 日消息，苹果公司今天（12 月 23 日）面向 iPhone、iPad 等用户，推送修订版 iOS 27.4 Beta 1 开发者预览版更新，在 12 月 15 日发布版本上修订完善。IT之家查询相关资料，附上本次修订内部版本变化如下：系统新版本（beta 1v2）被替换的旧版本iOS 27.424D5036l24D5036hiPadOS 27.424D5036l24D5",
+      "fetched_at": "2026-12-23T00:22:38.603552+00:00"
+    },
+    {
       "id": "a0280112b89c2640",
       "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
       "link": "https://www.ithome.com/1/045/998.htm",
@@ -43,7 +340,7 @@
       "category": "tech",
       "published_at": "2026-12-22T16:05:18+00:00",
       "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 24 日公布。领取链接：《抓抓地牢》IT之家附《抓抓地牢》游戏简介：《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建你的卡组，从抓娃娃机中抓取武器和道具！与敌人激战，搭配强",
-      "fetched_at": "2026-12-22T19:11:38.404003+00:00"
+      "fetched_at": "2026-12-23T00:22:38.603574+00:00"
     },
     {
       "id": "5972a513a706e676",
@@ -8327,17 +8624,6 @@
       "published_at": "2026-12-16T01:30:35+00:00",
       "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。查看全文",
       "fetched_at": "2026-12-16T06:27:49.350742+00:00"
-    },
-    {
-      "id": "4925c9dca9482e37",
-      "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
-      "link": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source_id": "ifanr",
-      "source_name": "爱范儿",
-      "category": "tech",
-      "published_at": "2026-12-16T00:18:55+00:00",
-      "summary": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常 · 国行 Switch 将于 12 月 31 日停止维修 · 问界新 M7 上市，增程版 28.98 万元起#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "fetched_at": "2026-12-16T06:27:42.619621+00:00"
     }
   ]
 }
