@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T15:42:49.020264+00:00",
-  "count": 840,
+  "generated_at": "2026-12-23T21:15:05.423260+00:00",
+  "count": 841,
   "sources": [
     {
       "id": "36kr",
@@ -34,6 +34,39 @@
     }
   ],
   "items": [
+    {
+      "id": "4ae3868e17a8b46e",
+      "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+      "link": "https://www.ithome.com/1/046/607.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-23T16:25:56+00:00",
+      "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排，除数据备份与迁移功能外，其他功能都会停止使用。IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测；可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景。今年 7 月，有报道称腾讯发布内部组织调整通知",
+      "fetched_at": "2026-12-23T21:14:56.607120+00:00"
+    },
+    {
+      "id": "ddacad3fc263e494",
+      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
+      "link": "https://www.ithome.com/1/046/606.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-23T16:13:41+00:00",
+      "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“听说上面的表情，只有鸿蒙手机才能看到。”IT之家注意到，从网页端查看博主的微博确实无法看见这一表情，不过搭载鸿蒙系统的手机上却可以正常显示（安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。IT之家注：Emoji 表情符号系",
+      "fetched_at": "2026-12-23T21:14:56.607161+00:00"
+    },
+    {
+      "id": "239ecc3ad8ec81e1",
+      "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
+      "link": "https://www.ithome.com/1/046/605.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-23T16:05:22+00:00",
+      "summary": "IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》，限免截至 12 月 25 日 0:00。领取链接：《Fortune Seller》IT之家附《Fortune Seller》游戏简介：以古物为筹码，售卖命运欢迎来到 《Fortune Seller》，这款风格诡谲黑暗的 Roguelike 游戏，讲述经营古董小店的故事。在这里每一笔交易都可能是你的最后一单",
+      "fetched_at": "2026-12-23T21:14:56.607196+00:00"
+    },
     {
       "id": "b80143faeda73a29",
       "title": "全球参赛次数最多的雪佛兰克尔维特 C5.R 赛车将拍卖，曾征战 71 场比赛",
@@ -9251,28 +9284,6 @@
       "published_at": "2026-12-16T22:34:18+00:00",
       "summary": "IT之家 12 月 17 日消息，微软昨天（12 月 16 日）发布博文，邀请 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新，包含 Build 26340.10280 更新。本次推送是继周一向 Beta、Beta（26H1）以及 Experimental（Future Platforms）通道发布更新之后的又一次预览版推",
       "fetched_at": "2026-12-16T23:57:18.943104+00:00"
-    },
-    {
-      "id": "e180a447de150e37",
-      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
-      "link": "https://www.ithome.com/1/043/183.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-16T16:16:02+00:00",
-      "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。模型定价：输入：每百万 Tokens 6 美元（IT之家注：现汇率约合 40.3 元人民币）输出：每百万 Tokens",
-      "fetched_at": "2026-12-16T23:57:18.943198+00:00"
-    },
-    {
-      "id": "acf360593cb635af",
-      "title": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题",
-      "link": "https://www.ithome.com/1/043/182.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-16T16:01:12+00:00",
-      "summary": "IT之家 12 月 17 日消息，AMD 现已发布 Adrenalin Edition 26.12.1 WHQL 正式版显卡驱动，面向 Windows 10 / 11 64 位系统（21H2 及以上版本），覆盖 Radeon RX 9000 / 7000 / 6000 / 5000 系列桌面与移动显卡、Radeon PRO 专业卡，以及带核显的锐龙系列 APU。IT之家附官方下载地址（whql-a",
-      "fetched_at": "2026-12-16T23:57:18.943073+00:00"
     }
   ]
 }
