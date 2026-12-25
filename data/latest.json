@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T17:39:10.892634+00:00",
-  "count": 819,
+  "generated_at": "2026-12-25T22:45:28.890427+00:00",
+  "count": 817,
   "sources": [
     {
       "id": "36kr",
@@ -43,7 +43,7 @@
       "category": "finance",
       "published_at": "2026-12-25T16:13:05+00:00",
       "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stage",
-      "fetched_at": "2026-12-25T17:39:08.888344+00:00"
+      "fetched_at": "2026-12-25T22:45:26.748164+00:00"
     },
     {
       "id": "bc5565d242566899",
@@ -54,7 +54,7 @@
       "category": "tech",
       "published_at": "2026-12-25T16:05:15+00:00",
       "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。领取链接：《DEATHLOOP》IT之家附《死亡循环》游戏简介：对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。如果",
-      "fetched_at": "2026-12-25T17:39:06.678379+00:00"
+      "fetched_at": "2026-12-25T22:45:24.694374+00:00"
     },
     {
       "id": "4b5499dc4ab26198",
@@ -9020,28 +9020,6 @@
       "published_at": "2026-12-18T22:54:11+00:00",
       "summary": "IT之家 12 月 19 日消息，Valve 上月底宣布取消原定于 2027 年 2 月举办的 Steam 新品节（Steam Next Fest）。然而，历史上新品节一直是中小型开发商展示作品、吸引玩家关注的重要渠道，Valve 此举导致许多团队不得不紧急调整游戏宣传和营销计划，也有部分团队选择另辟蹊径，自行向 Steam 平台申报举行第三方活动。对此，Valve 今天（12 月 19 日）更新",
       "fetched_at": "2026-12-19T00:24:09.557281+00:00"
-    },
-    {
-      "id": "010ecbb1192c2572",
-      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
-      "link": "https://www.ithome.com/1/044/349.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-18T22:43:42+00:00",
-      "summary": "IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元（IT之家注：现汇率约合 13.43 万亿元人民币）大关。这也是其股价连续六天上涨后的结果。在美国东部时间 12 月 18 日周五 16 点（北京时间 12 月 19 日凌晨 5 点）美股收盘后，Anthropic 股价报收 155.07 美元（现汇率约合 1,041 元人民",
-      "fetched_at": "2026-12-19T00:24:09.557324+00:00"
-    },
-    {
-      "id": "d05c01d5a8975c2f",
-      "title": "新兴勒索团伙 n0n 声称窃取亚马逊超 1.02 亿条数据，要求公司一周内支付赎金",
-      "link": "https://www.ithome.com/1/044/348.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-18T22:42:41+00:00",
-      "summary": "IT之家 12 月 19 日消息，据外媒 Cybernews 报道，新兴勒索软件团伙 n0n 近日将亚马逊列入其暗网数据泄露网站，声称窃取了超过 1.02 亿条与亚马逊购物、第三方卖家及音乐服务相关的数据记录。具体来看，n0n 声称从亚马逊窃取了超过 9,600 万条 2021 年 3 月的“流媒体购物受众”记录、超过 86.8 万条 2019 至 2020 年的“第三方市场卖家受众”记录、1 条",
-      "fetched_at": "2026-12-19T00:24:09.557368+00:00"
     }
   ]
 }
