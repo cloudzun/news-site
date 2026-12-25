@@ -1,7 +1,29 @@
 {
   "date": "2026-12-25",
-  "count": 821,
+  "count": 819,
   "items": [
+    {
+      "id": "d47bca6fce50f264",
+      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+      "link": "https://www.tmtpost.com/8253796.html",
+      "source_id": "tmtpost",
+      "source_name": "钛媒体",
+      "category": "finance",
+      "published_at": "2026-12-25T16:13:05+00:00",
+      "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stage",
+      "fetched_at": "2026-12-25T17:39:08.888344+00:00"
+    },
+    {
+      "id": "bc5565d242566899",
+      "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
+      "link": "https://www.ithome.com/1/047/763.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-25T16:05:15+00:00",
+      "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。领取链接：《DEATHLOOP》IT之家附《死亡循环》游戏简介：对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。如果",
+      "fetched_at": "2026-12-25T17:39:06.678379+00:00"
+    },
     {
       "id": "4b5499dc4ab26198",
       "title": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”",
@@ -8988,50 +9010,6 @@
       "published_at": "2026-12-18T22:42:41+00:00",
       "summary": "IT之家 12 月 19 日消息，据外媒 Cybernews 报道，新兴勒索软件团伙 n0n 近日将亚马逊列入其暗网数据泄露网站，声称窃取了超过 1.02 亿条与亚马逊购物、第三方卖家及音乐服务相关的数据记录。具体来看，n0n 声称从亚马逊窃取了超过 9,600 万条 2021 年 3 月的“流媒体购物受众”记录、超过 86.8 万条 2019 至 2020 年的“第三方市场卖家受众”记录、1 条",
       "fetched_at": "2026-12-19T00:24:09.557368+00:00"
-    },
-    {
-      "id": "53f316b4b703ef8f",
-      "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
-      "link": "https://www.ithome.com/1/044/346.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-18T17:00:45+00:00",
-      "summary": "IT之家 12 月 19 日消息，北京时间今天（19 日）凌晨，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI 迄今最智能、声音最自然的语音模型，原生支持全双工视频。借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说、看，与用户一来一往地自然交流，延续在早期 GPT‑Live 模型上熟悉的对话体验。实时视频特别适合提供分步指导、根据画面给出反馈，以及翻译书面文字。",
-      "fetched_at": "2026-12-19T00:24:09.557199+00:00"
-    },
-    {
-      "id": "30dd089c7018698e",
-      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-      "link": "https://www.ithome.com/1/044/345.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-18T16:46:18+00:00",
-      "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。该模型定价与上下文配置如下：输入：每百万 Tokens 1.5 美元（IT之家注：现汇率约合 10.1 元人民币）输出：每百万 Tokens 7.5 美元（现汇率约合 50.3 元人民币）Gemini Helium 拥有 100 万 Tok",
-      "fetched_at": "2026-12-19T00:24:09.557476+00:00"
-    },
-    {
-      "id": "0a0c9f610f87c13d",
-      "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
-      "link": "https://www.ithome.com/1/044/344.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-18T16:05:11+00:00",
-      "summary": "IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。领取链接：《速速上菜！》IT之家附《速速上菜！》游戏简介：快拉上你的“最佳损友”来《速速上菜》开餐厅啦！速速上菜！将混乱厨房和餐厅管理的元素与战略规划和发展相结合，使玩家得以烹饪出一道独一无二又有趣的 Roguelite 菜肴。最多可供四名玩家白手起家打造并经营餐厅，体验包括选择餐盘",
-      "fetched_at": "2026-12-19T00:24:09.557523+00:00"
-    },
-    {
-      "id": "8f72ad0c6ef45b93",
-      "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
-      "link": "https://www.ithome.com/1/044/343.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-18T16:01:03+00:00",
-      "summary": "IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下：HarmonyOS 版本API 版本设备量占比7.0.0包含 26.0.0 及 26.0.190.19%6.1.06.1",
-      "fetched_at": "2026-12-19T00:24:09.557582+00:00"
     }
   ]
 }
