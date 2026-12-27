@@ -3,6 +3,83 @@
   "count": 786,
   "items": [
     {
+      "id": "d626e7ca749824fc",
+      "title": "【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
+      "link": "https://www.tmtpost.com/8254620.html",
+      "source_id": "tmtpost",
+      "source_name": "钛媒体",
+      "category": "finance",
+      "published_at": "2026-12-27T23:20:00+00:00",
+      "summary": "银企直连端口遭入侵，有企业出现百万元级损失；娃哈哈巢湖工厂关停，部分员工的补偿款已经到账；比亚迪追加投资地平线1亿美元，战略合作全面覆盖芯片、智驾等核心领域；SK海力士宣布完成HBM4E的研发并提前启动量产；业内辟谣“经营贷倒查十年”；今年前10个月全国上线微短剧近55万部，同比增幅约1600%；英国卫报警示2027全球经济五大风险",
+      "fetched_at": "2026-12-27T23:43:24.722536+00:00"
+    },
+    {
+      "id": "e9862bb32b9b7874",
+      "title": "消息称《GTA6》实体盒装版游戏在日本市场大幅溢价，部分经销商定价已达标准价 2 倍",
+      "link": "https://www.ithome.com/1/048/272.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T23:05:06+00:00",
+      "summary": "IT之家 12 月 28 日消息，据外媒 Automaton 报道，尽管《GTA 6》游戏实体盒装版本不附带实体光盘，仅提供数字兑换码。然而相应版本游戏在日本市场甚至出现价格大幅上涨的情况，部分商品售价达到标准定价的两倍，部分收藏者愿意为游戏包装盒和附赠海报加钱买单。据报道，《GTA 6》PS5 和 XBOX Series X｜S 实体盒装版本在日本的首发售价均为 9,800 日元（IT之家注：现",
+      "fetched_at": "2026-12-27T23:43:22.404732+00:00"
+    },
+    {
+      "id": "aaa68c00b4f5a1ab",
+      "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+      "link": "https://www.ithome.com/1/048/271.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T23:04:19+00:00",
+      "summary": "IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，未经授权的第三方访问了 Mistral AI 旗下 Vibe 助手的多个工作环境，被盗数据可能包括源代码、机密文件、历史对话记录及各类敏感凭据。IT之家从原报道获悉，此次事件涉及 Vibe Code 和 Vibe Work 的部分功能，这两",
+      "fetched_at": "2026-12-27T23:43:22.404779+00:00"
+    },
+    {
+      "id": "b446c87c9dfe3a03",
+      "title": "FuriLabs 推出第四代 Linux 手机 FLX1X：升级 USB-C 3.1 接口、天玑 900 + 8G + 128G 售 550 美元",
+      "link": "https://www.ithome.com/1/048/270.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T22:58:11+00:00",
+      "summary": "IT之家 12 月 28 日消息，FuriLabs 正式推出第四代 Linux 手机 FLX1X，新机接替此前售罄的 FLX1s+，在延续原有机身设计和核心配置的基础上，升级 USB-C 3.1 接口、Asahi Dragontrail 玻璃、立体声扬声器及机身结构，并首次推出限量白色版本。其中黑色版和限量白色版售价均为 550 美元（IT之家注：现汇率约合 3,680 元人民币）。该机主打基于 ",
+      "fetched_at": "2026-12-27T23:43:22.404841+00:00"
+    },
+    {
+      "id": "631e362f7c011148",
+      "title": "谷歌将于 2027 年 1 月停用 Gmail 网页版“检查其他账户的邮件”及“Gmailify”2 项功能",
+      "link": "https://www.ithome.com/1/048/269.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T22:49:30+00:00",
+      "summary": "IT之家 12 月 28 日消息，谷歌宣布，将于 2027 年 1 月停止 Gmail 旗下“检查其他账户的邮件（Check mail from other accounts）”和 Gmailify 两项涉及第三方邮箱账号的功能。其中，“检查其他账户的邮件”功能可以自动将其他邮箱账户收到的邮件导入 Gmail 网页版。该功能停用后，第三方邮箱仍会正常接收新邮件，但 Gmail 将不再自动抓取和导入",
+      "fetched_at": "2026-12-27T23:43:22.404878+00:00"
+    },
+    {
+      "id": "437198ec0911d18f",
+      "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "link": "https://www.ithome.com/1/048/268.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T22:47:55+00:00",
+      "summary": "IT之家 12 月 28 日消息，据科技媒体 SammyGuru 昨天报道，三星可能将在 Galaxy Z Fold 9 和 Z Fold 9 Ultra 折叠屏手机上重新引入 S Pen 手写笔支持，三星笔记（Samsung Notes）应用近期的代码变动说明，三星正在为即将推出的机型适配手写输入功能。该媒体拆解 4.4.51.9 版本的三星笔记后发现，该应用包含一份支持笔迹预测功能的设备列表，",
+      "fetched_at": "2026-12-27T23:43:22.404927+00:00"
+    },
+    {
+      "id": "10220e43a2cdc54f",
+      "title": "《GTA 6》配音演员透露 Rockstar 严格保密规定：发售当天晒动作捕捉自拍照被勒令删除",
+      "link": "https://www.ithome.com/1/048/267.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T22:41:46+00:00",
+      "summary": "IT之家 12 月 28 日消息，随着《GTA 6》上市，参与本作开发的演员和工作人员也陆续获准公开自己的参与经历。不过，为角色 Cal Hampton 配音的演员 Bobby Moynihan 似乎因为发售当天过于兴奋，违反了 Rockstar 的保密规定。据报道，Bobby Moynihan 在接受 Lil Wayne 和 Craig Carton 主持的《Joint Venture》播客采访",
+      "fetched_at": "2026-12-27T23:43:22.404959+00:00"
+    },
+    {
       "id": "ec911c525d078c18",
       "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
       "link": "https://www.ithome.com/1/048/266.htm",
@@ -11,7 +88,7 @@
       "category": "tech",
       "published_at": "2026-12-27T16:05:26+00:00",
       "summary": "IT之家 12 月 28 日消息，Epic 今日送出的游戏是《纪念碑谷 3》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 29 日公布。领取链接：《纪念碑谷 3》IT之家附《纪念碑谷 3》游戏简介：在这款屡获殊荣的《纪念碑谷》系列游戏的最新作品中扬帆起航，开启冒险之旅。踏上激动人心的新旅程，进入一个迷人的解谜世界。引导年轻的学徒诺尔，穿梭于不断变化的建筑和不断上涨的潮汐之间，",
-      "fetched_at": "2026-12-27T19:38:08.031467+00:00"
+      "fetched_at": "2026-12-27T23:43:22.405005+00:00"
     },
     {
       "id": "dc8610c0b35ddd53",
@@ -8570,83 +8647,6 @@
       "published_at": "2026-12-21T00:33:49+00:00",
       "summary": "要让AI真正服务于人，仅有强大的智能还不够，还要做到可信、可控、可解释。",
       "fetched_at": "2026-12-21T05:20:34.290391+00:00"
-    },
-    {
-      "id": "3169128af1feba3e",
-      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-      "link": "https://sspai.com/post/121121",
-      "source_id": "sspai",
-      "source_name": "少数派",
-      "category": "tech",
-      "published_at": "2026-12-20T23:11:40+00:00",
-      "summary": "Anthropic 宣布扩大 Claude 安全限制尊界制动踏板支架断裂事件通报调查结果，厂商启动召回OpenAI 融资受阻谷歌限制未登录用户查看前三页搜索结果1Password 被假面试者植入恶意代码导致数据泄漏苹果对中国大陆账号换区施加频率限制看看就行的简讯少数派的近期动态你可能错过的好文章查看全文",
-      "fetched_at": "2026-12-21T14:56:49.736620+00:00"
-    },
-    {
-      "id": "0af50bf38c30d162",
-      "title": "每天缺水 5000 万升，印度塔那居民上街抗议亚马逊在家门口建大型数据中心",
-      "link": "https://www.ithome.com/1/044/847.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-20T23:05:27+00:00",
-      "summary": "IT之家 12 月 21 日消息，据英国《金融时报》报道，作为在印度投资 200 亿美元（IT之家注：现汇率约合 1,342.7 亿元人民币）计划的一部分，美国科技巨头亚马逊开始在大孟买地区兴建一座占地面积相当于 22 个足球场的数据中心。项目刚一动工，便迅速遭到当地居民抵制。居民们走上街头抗议，游说政界人士，并咨询法律意见，试图叫停这个功率达 422 兆瓦的项目。“为什么？这是大家都在问的问题。",
-      "fetched_at": "2026-12-20T23:25:07.701300+00:00"
-    },
-    {
-      "id": "337dc24689729a69",
-      "title": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用",
-      "link": "https://www.ithome.com/1/044/846.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-20T23:00:14+00:00",
-      "summary": "IT之家 12 月 21 日消息，电影《沙丘 3（Dune：Part Three）》导演丹尼斯 · 维伦纽瓦（Denis Villeneuve）近日接受《洛杉矶时报》采访时表示，影片制作过程中没有使用 AI 技术。维伦纽瓦明确表示，虽然电影中包含大量计算机生成图像（CGI），但并未使用 AI。他同时强调，自己并不反对其他电影制作人使用 AI，也不会简单地将这项技术划分为好与坏，关键在于如何使用。维",
-      "fetched_at": "2026-12-20T23:25:07.701338+00:00"
-    },
-    {
-      "id": "77f8dd0f334bb356",
-      "title": "Steam 国区 3.4 元，经典侦探游戏《暴雨》迎 1 折新史低优惠",
-      "link": "https://www.ithome.com/1/044/845.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-20T22:51:57+00:00",
-      "summary": "IT之家 12 月 21 日消息，发行商 Quantic Dream 宣布旗下经典侦探游戏《暴雨（Heavy Rain）》在 Steam 平台开启 0.5 折新史低优惠，游戏在国区原价 68 元，现折扣后 3.4 元，优惠将于 1 月 5 日结束，IT之家附游戏商品页如下（点此访问）。据介绍，本作支持简繁中文界面字幕，通过 Steam Deck 掌机验证，截至IT之家发稿游戏好评率为 83%“特别",
-      "fetched_at": "2026-12-20T23:25:07.701363+00:00"
-    },
-    {
-      "id": "a11a80858bf0a941",
-      "title": "发射前约 20 分钟紧急叫停，SpaceX 星舰第 16 次试飞因发射台燃料泄漏推迟",
-      "link": "https://www.ithome.com/1/044/844.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-20T22:51:32+00:00",
-      "summary": "IT之家 12 月 21 日消息，想要再次看到 SpaceX 星舰升空，至少还得再等一天。IT之家注意到，SpaceX 原计划于当地时间 12 月 20 日下午，在美国得克萨斯州南部的星舰基地（Starbase）进行星舰第 16 次试飞。星舰是人类迄今建造的体型最大、推力最强的火箭。然而，就在发射倒计时还剩约 20 分钟时，一场技术故障打乱了这一计划。SpaceX 发言人丹 · 休奥特（Dan H",
-      "fetched_at": "2026-12-20T23:25:07.701401+00:00"
-    },
-    {
-      "id": "619a5ae7726a4da5",
-      "title": "网易《无限大》App Store 预上架页面曝光：提供高级通行证、月度特权等内购选项",
-      "link": "https://www.ithome.com/1/044/843.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-20T22:46:28+00:00",
-      "summary": "IT之家 12 月 21 日消息，综合外媒 Push Square 报道，网易《无限大》现已更新 App Store 预上架页面，展示了游戏中部分内购项目的价格。其中，虚拟货币 Cosmix（金约币）分为 60、300、980、1980、3280 和 6480 单位六档，售价依次为 0.95、4.59、14.99、30.49、50.90 和 99.99 美元（IT之家注：现汇率约合 671.3 元",
-      "fetched_at": "2026-12-20T23:25:07.701424+00:00"
-    },
-    {
-      "id": "004753b36c3e4b4a",
-      "title": "日本全家便利店打印服务遭黑客非法访问，36 万余条信息泄露",
-      "link": "https://www.ithome.com/1/044/842.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-20T22:41:42+00:00",
-      "summary": "IT之家 12 月 21 日消息，日本全家便利店（FamilyMart）披露，旗下文件打印服务「FamilyMart Network Print」的手机应用相关服务器遭到非法访问，用户通过手机应用上传的部分打印信息可能已经泄露。据 FamilyMart 披露，12 月 16 日凌晨 5 时左右，相关服务器检测到异常访问行为，并于当天 10 时 25 分实施访问限制，同时修复系统。12 月 17 日",
-      "fetched_at": "2026-12-20T23:25:07.701448+00:00"
     }
   ]
 }
