@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T20:47:17.814343+00:00",
-  "count": 785,
+  "generated_at": "2026-12-27T00:36:03.923356+00:00",
+  "count": 789,
   "sources": [
     {
       "id": "36kr",
@@ -35,6 +35,204 @@
   ],
   "items": [
     {
+      "id": "6bf4a5a9fc86f735",
+      "title": "飞利浦推出“27E3N2200ZS”27 英寸显示器：1080P 180Hz，649 元",
+      "link": "https://www.ithome.com/1/048/010.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T00:17:54+00:00",
+      "summary": "IT之家 12 月 27 日消息，飞利浦现已在京东上架一款型号为“27E3N2200ZS”的 27 英寸显示器，该机主打 1080P 180Hz，定价为 649 元。京东飞利浦“27E3N2200ZS”显示器 649 元直达链接该机配备一块 1920x1080 分辨率 180Hz IPS 面板，显示器亮度 250 尼特，对比度 1500:1，GtG 响应速度 4ms，显示器支持 8-Bit 色彩，",
+      "fetched_at": "2026-12-27T00:35:59.678276+00:00"
+    },
+    {
+      "id": "e3217cd7bd1a1ff0",
+      "title": "SK 海力士宣布完成 HBM4E 研发，正式进入量产",
+      "link": "https://www.ithome.com/1/048/009.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T00:13:02+00:00",
+      "summary": "IT之家 12 月 27 日消息，SK 海力士今日宣布，其新一代超高性能 DRAM 产品 HBM4E 的研发工作已完成，正式进入量产阶段。IT之家了解到，SK 海力士此次率先量产的是 8 层堆叠 HBM4E。该产品由 8 颗容量为 32Gb 的 DRAM 裸片垂直堆叠而成，顺应客户需求。与上一代 HBM4 相比，HBM4E 的性能和能效大幅提升。其单引脚数据传输速率超过 16Gbps，达到行业领先",
+      "fetched_at": "2026-12-27T00:35:59.678302+00:00"
+    },
+    {
+      "id": "54fbef33950ddc68",
+      "title": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星",
+      "link": "https://www.ithome.com/1/048/008.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T00:10:07+00:00",
+      "summary": "IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据，发现一颗位于恒星宜居带的潜在系外行星，其表面可能存在液态水。据介绍，Emmett Bicker 在分析数据时，发现编号为 TIC 38515255 的恒星亮度出现周期性下",
+      "fetched_at": "2026-12-27T00:35:59.678327+00:00"
+    },
+    {
+      "id": "2c6382f310073a56",
+      "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
+      "link": "https://www.ithome.com/1/048/007.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T00:05:51+00:00",
+      "summary": "IT之家 12 月 27 日消息，12 月 26 日，上海海思举办了首届开发者大会。据海思技术有限公司公众号昨日分享，目前，开源鸿蒙已迈入规模化发展新阶段，基于开源鸿蒙的智能硬件已超过 13.5 亿台（工信部公开数据），星闪芯片累计出货超过 3.8 亿颗，落地产品超过 1100 款（星闪联盟官方数据）。IT之家注：开放原子开源鸿蒙（OpenAtom OpenHarmony，简称“开源鸿蒙”或“Op",
+      "fetched_at": "2026-12-27T00:35:59.678366+00:00"
+    },
+    {
+      "id": "4143279658ff493c",
+      "title": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
+      "link": "https://www.ithome.com/1/048/006.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T00:04:19+00:00",
+      "summary": "IT之家 12 月 27 日消息，外媒 9To5Mac 昨日发文，预测苹果 MacBook 全系机型何时更换触屏。作为参考，苹果今秋发布首款触屏 MacBook Pro，市场反应较为平淡。一方面是内存价格持续飙升导致新机售价高昂，另一方面则是苹果并没有充分体现电脑加上触控屏的价值。无论你是否喜欢用手指点电脑屏幕，如今触控屏已经成为 MacBook 产品线的一部分。彭博社记者马克 · 古尔曼曾在今年",
+      "fetched_at": "2026-12-27T00:35:59.678425+00:00"
+    },
+    {
+      "id": "d2ee06b7c2a6760f",
+      "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
+      "link": "https://www.ithome.com/1/048/005.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-27T00:02:14+00:00",
+      "summary": "IT之家 12 月 27 日消息，知名爆料人士 Evan Blass 现已在 X 平台曝光了三星 Galaxy S27 Ultra 手机配色信息，相应机型预计提供以下五种配色：水蓝色（Aqua Blue）、蓝黑色（Blue Black）、奶油色（Cream）、香草粉（Pink Vanilla）和覆盆子红（Raspberry）。IT之家注意到，这些名称与此前曝光的 Galaxy S27 Pro 和 ",
+      "fetched_at": "2026-12-27T00:35:59.678471+00:00"
+    },
+    {
+      "id": "9064de66b488b6bd",
+      "title": "微软工程师为 Linux 7.5 内核引入优化补丁：消除二次复杂度冗余遍历，令多核心服务器启动更快",
+      "link": "https://www.ithome.com/1/048/004.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:51:55+00:00",
+      "summary": "IT之家 12 月 27 日消息，据 Phoronix 报道，微软工程师 Saurabh Sengar 现已为 Linux 内核启动流程带来一项优化，在多核服务器及虚拟机环境中减少 CPU 初始化耗时。相关补丁已合并至 Linux 7.5 内核的 Workqueue（工作队列）代码，能够避免系统启动时重复遍历所有 CPU 工作线程池。在技术层面，此前 Linux 内核在执行 workqueue_o",
+      "fetched_at": "2026-12-27T00:35:59.678498+00:00"
+    },
+    {
+      "id": "2c898ae4eb56e866",
+      "title": "维护成本高昂：美国传统铜缆固话业务加速退场，运营商 AT&T 已获准在 20 个州部分地区关停服务",
+      "link": "https://www.ithome.com/1/048/003.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:46:18+00:00",
+      "summary": "IT之家 12 月 27 日消息，据外媒 Phonearena 报道，近期美国传统铜缆固定电话服务（POTS，Plain Old Telephone Service）正加速退出市场，随着美国联邦通信委员会（FCC）陆续批准申请，AT&amp;T、Verizon 两家运营商正大力推动用户转向光纤网络和蜂窝通信服务。据介绍，AT&amp;T 和 Verizon 希望停止提供传统铜缆固定电话服务的原因，",
+      "fetched_at": "2026-12-27T00:35:59.678520+00:00"
+    },
+    {
+      "id": "bd16fb6af3720dcd",
+      "title": "索尼实体游戏营销翻车后，任天堂晒出相隔 28 年的两份《塞尔达传说》圣诞礼物",
+      "link": "https://www.ithome.com/1/048/002.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:38:32+00:00",
+      "summary": "IT之家 12 月 27 日消息，任天堂欧洲社交媒体账号于圣诞节（12 月 25 日）发文，晒出相隔 28 年的两份圣诞礼物：《塞尔达传说：时之笛》（N64）和《塞尔达传说：时之笛重制版》（Switch 2）。尽管任天堂并没有在正文中说什么，但评论区的玩家们很快拿索尼对比。作为参考，索尼今年 7 月宣布，自 2028 年 1 月起，PlayStation 平台的新游戏将仅以数字形式发售，不再推出实",
+      "fetched_at": "2026-12-27T00:35:59.678548+00:00"
+    },
+    {
+      "id": "2b6edb7bf3d03221",
+      "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+      "link": "https://www.ithome.com/1/048/001.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:26:19+00:00",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有：1. 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源因 Anthropic 限制 Claude 用于预训练研究，引发全球开源社区抵制，国内声湃、蚂蚁 inclusionAI、原点星辉先后从内容访问、开源授权等方面限制 A",
+      "fetched_at": "2026-12-27T00:35:59.678710+00:00"
+    },
+    {
+      "id": "50cb973b92886ebc",
+      "title": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题",
+      "link": "https://www.ithome.com/1/048/000.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:18:49+00:00",
+      "summary": "IT之家 12 月 27 日消息，B站 UP 主“iiiiol”昨晚最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。该 UP 主直接在标题宣布，这次实现了“全太阳系首发 iOS 加屏下指纹”。据介绍，在 AI 的协助下，成功让小米 REDMI K90 手机在 iOS 26 系统下实现了屏下指纹功能，模拟机型为 iPhone 17。从画面可以看到，这台 K90 手机在设置页面能够",
+      "fetched_at": "2026-12-27T00:35:59.678866+00:00"
+    },
+    {
+      "id": "34cedec8867d0041",
+      "title": "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂",
+      "link": "https://www.ithome.com/1/047/999.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:13:02+00:00",
+      "summary": "IT之家 12 月 27 日消息，华擎近日推出 RBK-100 物理 AI 开发套件，这款产品主打开箱即用，可简化机械臂操作流程，帮助企业用户降低机器人开发门槛。据介绍，这款产品附带两条六自由度机械臂、RGB-D 摄像头和 NUC BOX-358H 迷你主机。其中机械臂采用主从式设计，用户只需手动操控主机械臂演示所需动作，从机械臂便会同步复现相应动作。系统还可记录相关数据，用于 AI 模型训练。同",
+      "fetched_at": "2026-12-27T00:35:59.678887+00:00"
+    },
+    {
+      "id": "75ff57a6bd61f019",
+      "title": "小米米家冰箱巨能装 Pro 513L 法式发售：双系统设计、机身薄至 60cm，2999 元",
+      "link": "https://www.ithome.com/1/047/998.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:08:35+00:00",
+      "summary": "IT之家 12 月 27 日消息，小米旗下米家冰箱巨能装 Pro 513L 法式现已在有品（点此访问）发售，定价为 2999 元。据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。配备离子全域净化系统，除菌率可达 99.999%。同时，该冰箱的冷冻层配备双层直开大抽屉，上层最宽可达 65cm 宽，可轻松存储战斧牛排、大羊腿等食材。机身薄至 60cm，容量",
+      "fetched_at": "2026-12-27T00:35:59.678902+00:00"
+    },
+    {
+      "id": "dc8b6a7bdf19f11b",
+      "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机发售：43 小时续航、主打“空气感佩戴”，349 元",
+      "link": "https://www.ithome.com/1/047/997.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:05:39+00:00",
+      "summary": "IT之家 12 月 27 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东发售，该耳机主打“空气感佩戴”，提供 43 小时续航，首发价 349 元。京东荣耀 Life FlyClip 3 耳机 349 元直达链接该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。充电盒重量为 35.3g，外壳涂覆准分子手感漆，具有防滑、耐刮且",
+      "fetched_at": "2026-12-27T00:35:59.678926+00:00"
+    },
+    {
+      "id": "32caf58fca4e1835",
+      "title": "A12Z iPad Pro 变身 Mac：开发者成功为其移植 macOS 27.3.1，支持 Apple Pencil、120Hz 刷新率等特性",
+      "link": "https://www.ithome.com/1/047/996.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:03:01+00:00",
+      "summary": "IT之家 12 月 27 日消息，开发者 Paul Praschl 及 nfzerox 合作，成功让 2020 款苹果 iPad Pro 11 英寸（A12Z）原生运行 macOS Golden Gate 27.3.1 系统。与通过兼容层形式在 iPadOS 上运行 macOS 应用不同，相应项目通过直接移植 macOS 内核，实现了裸机（Bare Metal）启动，令 macOS 在 iPad ",
+      "fetched_at": "2026-12-27T00:35:59.679043+00:00"
+    },
+    {
+      "id": "376dffa5ada35310",
+      "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "link": "https://www.ithome.com/1/047/995.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T23:00:28+00:00",
+      "summary": "IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。IT之家附本次更新详情如下：新增功能新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指",
+      "fetched_at": "2026-12-27T00:35:59.679125+00:00"
+    },
+    {
+      "id": "09d64258360b3898",
+      "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+      "link": "https://www.ithome.com/1/047/994.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T22:51:42+00:00",
+      "summary": "IT之家 12 月 27 日消息，梅赛德斯-奔驰 CEO 康林松（Ola Källenius）近日接受德国媒体《世界报》（Welt）采访时表示，面对中国汽车产业带来的竞争压力，以及美国贸易政策频繁变化带来的不确定性，梅赛德斯-奔驰必须调整传统出口模式，进一步加强区域化经营，在中国市场采取更多行动，同时增加对美国市场的投资。康林松指出，汽车产业始终处于持续变革之中。从奔驰创始人卡尔・本茨和戈特利布・",
+      "fetched_at": "2026-12-27T00:35:59.679178+00:00"
+    },
+    {
+      "id": "3b66194afe1ac011",
+      "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+      "link": "https://www.ithome.com/1/047/993.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-26T22:44:39+00:00",
+      "summary": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。事实上，微软早已承认如今 Windows 系统开发工作已大量融入 AI，这与微软 CEO 萨提亚",
+      "fetched_at": "2026-12-27T00:35:59.679205+00:00"
+    },
+    {
       "id": "e105ed2075111ef2",
       "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
       "link": "https://www.ithome.com/1/047/992.htm",
@@ -43,7 +241,7 @@
       "category": "tech",
       "published_at": "2026-12-26T16:05:18+00:00",
       "summary": "IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。领取链接：《UNBEATABLE》IT之家附《UNBEATABLE》游戏简介：《UNBEATABLE》是一款充满日式动画气息的节奏冒险游戏。在这里，你将在舞台上大杀四方，同时真的把舞台砸个稀烂。在节奏玩法中，你只需要两",
-      "fetched_at": "2026-12-26T20:47:13.075696+00:00"
+      "fetched_at": "2026-12-27T00:35:59.679237+00:00"
     },
     {
       "id": "5066eb6bfa3d05d4",
@@ -8514,160 +8712,6 @@
       "published_at": "2026-12-20T00:45:16+00:00",
       "summary": "美股重要调整，下周一生效",
       "fetched_at": "2026-12-20T10:44:00.816018+00:00"
-    },
-    {
-      "id": "35b1e6364fa916f6",
-      "title": "微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁",
-      "link": "https://www.ithome.com/1/044/648.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:38:30+00:00",
-      "summary": "IT之家 12 月 20 日消息，综合路透社及福克斯新闻报道，美国司法部于当地时间周三证实，一个正在逐步淘汰的旧版紧急警报系统遭到黑客入侵，目前已经将该系统关闭。据报道，安全研究机构 Gambit Security 最先发现此次入侵事件，攻击者在使用一款名为 ARTEX 的 AI 测试工具时，意外将相关日志暴露在互联网上。这些日志显示，攻击者可能访问了包含政府雇员电话号码和短信内容的数据库。不过，",
-      "fetched_at": "2026-12-19T23:50:15.197178+00:00"
-    },
-    {
-      "id": "9042506a5674d70b",
-      "title": "卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年",
-      "link": "https://www.ithome.com/1/044/647.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:36:04+00:00",
-      "summary": "IT之家 12 月 20 日消息，距离上一部正传作品问世整整 20 年后，《鬼武者》系列终于凭借《鬼武者：剑之道》迎来了正统续作。目前，该作销量已突破 200 万份，这对卡普空以及《鬼武者》系列未来的发展而言，无疑都是好消息。如今，卡普空也透露了对该系列未来的设想，《鬼武者》有望迎来更多新作。在接受 GamesRadar 采访时，《鬼武者：剑之道》游戏总监二瓶贤（Satoru Nihei）和制作人",
-      "fetched_at": "2026-12-19T23:50:15.197209+00:00"
-    },
-    {
-      "id": "687dab4aae84318f",
-      "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
-      "link": "https://www.ithome.com/1/044/646.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:30:11+00:00",
-      "summary": "IT之家 12 月 20 日消息，据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。围绕 AI 模型训练使用受版权保护的内容这一问题，版权所有者已发起数十起诉讼，而本案是首起由新闻机构针对 AI 训练提起的集体诉讼。如果法院批准其集体诉讼资格，多家媒体的索赔请求有望合并审理，赔偿金额也可",
-      "fetched_at": "2026-12-19T23:50:15.197236+00:00"
-    },
-    {
-      "id": "6a41145e8c42cf90",
-      "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
-      "link": "https://www.ithome.com/1/044/645.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:28:25+00:00",
-      "summary": "IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthropic 技术的 AI 初创公司、投资者和研究人员不满。批评者认为，Anthropic 此举可能损害市场竞争，并质疑相关限制能否真正提升 AI 安全性。投资人 Sar",
-      "fetched_at": "2026-12-19T23:50:15.197258+00:00"
-    },
-    {
-      "id": "15d9b256e9673668",
-      "title": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布...",
-      "link": "https://www.ithome.com/1/044/644.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:28:03+00:00",
-      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 20 日星期日，今天的重要科技资讯有：1. 尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布：结构强度设计存在问题，断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。&gt;&gt; 查看详情2. 顺丰同城回应“王自如团",
-      "fetched_at": "2026-12-19T23:50:15.197365+00:00"
-    },
-    {
-      "id": "8fddf8d8ec02576a",
-      "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
-      "link": "https://www.ithome.com/1/044/643.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:24:06+00:00",
-      "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今，谷歌旗下 AI 实验室 DeepMind 的一名核心成员也加入了呼吁放缓 AI 研发步伐的行列。尼尔 · 南达（Neel Nanda）此前是 DeepMind 可解释性研究团队的成员，该团队主要研究 AI 模型的“思维”机制，目标之一是在 AI ",
-      "fetched_at": "2026-12-19T23:50:15.197397+00:00"
-    },
-    {
-      "id": "50cd3d8fb2a979c2",
-      "title": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
-      "link": "https://www.ithome.com/1/044/642.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:22:21+00:00",
-      "summary": "IT之家 12 月 20 日消息，智能家居厂商 Shelly 发布公告，称其云端服务 Shelly Cloud 遭遇网络攻击，攻击者可能获取了用户电子邮箱地址以及 Shelly 设备的 IP 地址。▲ Shelly 的摄像头产品综合 Shelly 安全通报，一名身份不明的攻击者于 2026 年 12 月 17 日侵入了公司部分 IT 基础设施，相关设施用于运行 Shelly Cloud 云服务。公",
-      "fetched_at": "2026-12-19T23:50:15.197420+00:00"
-    },
-    {
-      "id": "5a59c114f5a87121",
-      "title": "魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS",
-      "link": "https://www.ithome.com/1/044/641.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:21:46+00:00",
-      "summary": "IT之家 12 月 20 日消息，魅族新设备近日完成入网，相关页面显示其支持 5G。前星纪魅族中国区 CMO 万志强回应称，新机为魅族小方块，5G Powered by FlymeAIOS，快量产了。参考IT之家此前报道，在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相。据介绍，魅族 AI 小方块概念机搭载基于原生 AI 的 Flyme AIOS，通过深度融",
-      "fetched_at": "2026-12-19T23:50:15.197443+00:00"
-    },
-    {
-      "id": "abb5f3fc6a74dede",
-      "title": "买断版也逃不过：微软停用 Office 2016 在线视频插入功能",
-      "link": "https://www.ithome.com/1/044/640.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:15:44+00:00",
-      "summary": "IT之家 12 月 20 日消息，尽管微软目前主推 Microsoft 365 办公套件，但仍有不少旧版 Office 在使用中，其中就包括将于本月底结束支持的 Office Online Server（OOS）。如今，微软又宣布将停用 Office 2016 的一项功能，此举可能会促使部分用户考虑升级。此次被砍掉的是买断版 Office 2016 中 Word 2016 和 PowerPoint",
-      "fetched_at": "2026-12-19T23:50:15.197468+00:00"
-    },
-    {
-      "id": "1cf24afb15e31d3f",
-      "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
-      "link": "https://www.ithome.com/1/044/639.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:11:04+00:00",
-      "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。根据披露文件，Michael Rejent 称 SMART 系统给出的建议经常与当地资深专业人员的判断相矛盾，导致一线空管人员难以判断应该采纳哪种方案，并增加了工作中的困惑。R",
-      "fetched_at": "2026-12-19T23:50:15.197487+00:00"
-    },
-    {
-      "id": "acdbd3e27a31c76c",
-      "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
-      "link": "https://www.ithome.com/1/044/638.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:07:05+00:00",
-      "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K-",
-      "fetched_at": "2026-12-19T23:50:15.197516+00:00"
-    },
-    {
-      "id": "4b888c1213bc7908",
-      "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
-      "link": "https://www.ithome.com/1/044/637.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T23:00:44+00:00",
-      "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。据介绍，Open",
-      "fetched_at": "2026-12-19T23:50:15.197544+00:00"
-    },
-    {
-      "id": "54e60c5af6cb7033",
-      "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
-      "link": "https://www.ithome.com/1/044/636.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T22:54:01+00:00",
-      "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。Reddit 用户 Pizzapplepine 当地",
-      "fetched_at": "2026-12-19T23:50:15.197578+00:00"
-    },
-    {
-      "id": "20668610783f5692",
-      "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
-      "link": "https://www.ithome.com/1/044/635.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-19T22:49:10+00:00",
-      "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。苹果在招聘介绍中表示，入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供",
-      "fetched_at": "2026-12-19T23:50:15.197601+00:00"
     }
   ]
 }
