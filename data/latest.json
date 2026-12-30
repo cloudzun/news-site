@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T14:06:17.697132+00:00",
-  "count": 631,
+  "generated_at": "2026-12-30T21:15:13.735527+00:00",
+  "count": 617,
   "sources": [
     {
       "id": "36kr",
@@ -34,6 +34,28 @@
     }
   ],
   "items": [
+    {
+      "id": "befdff358ae3b64a",
+      "title": "4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%",
+      "link": "https://www.ithome.com/1/050/063.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-30T16:18:41+00:00",
+      "summary": "IT之家 12 月 31 日消息，据工信微报，今年前 11 个月我国移动互联网流量达 4187 亿 GB，同比增长 16.7%；11 月当月户均移动互联网接入流量 25.09GB，同比增长 14%。前 11 个月，通信业整体运行平稳。电信业务总量平稳增长，新型基础设施建设有序推进，5G、千兆、物联网等用户规模持续扩大，移动互联网接入流量较快增长。前 11 个月，电信业务收入累计完成 1.57 万亿",
+      "fetched_at": "2026-12-30T21:15:09.368243+00:00"
+    },
+    {
+      "id": "c579d86ceb8fd702",
+      "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
+      "link": "https://www.ithome.com/1/050/062.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "tech",
+      "published_at": "2026-12-30T16:05:28+00:00",
+      "summary": "IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库，限时 24 小时。下一款免费游戏将于 1 月 1 日公布。领取链接：《蟹蟹寻宝奇遇》IT之家附《蟹蟹寻宝奇遇》游戏简介：一款在摇摇欲坠的世界里的类魂冒险游戏。你作为寄居蟹克里尔，需要将周围的垃圾用作外壳，以抵御比你大很多倍的敌人的攻击。",
+      "fetched_at": "2026-12-30T21:15:09.368290+00:00"
+    },
     {
       "id": "3fcae59da526cde2",
       "title": "不用折腾 Home Assistant：飞牛 NAS 新支持小米米家设备接入苹果家庭，实现 iPhone 原生控制",
@@ -6798,182 +6820,6 @@
       "published_at": "2026-12-23T23:20:00+00:00",
       "summary": "恒大海花岛即将易主；理想前“智驾一号位”郎咸朋已加入新石器，获合伙人级别待遇；燕麦奶巨头OATLY出售大中华区业务；马斯克：Neuralink的Blindsight已准备好进行首次人类植入，正等待FDA批准；OpenAI为ChatGPT新增金融服务功能；中国首个预包装食品数字标签国家标准发布；财政部出台指导意见加快推进会计数智化工作；填补技术规范空白，首个国际旅行医学服务指南国家标准发布；工信部：",
       "fetched_at": "2026-12-24T02:26:41.665329+00:00"
-    },
-    {
-      "id": "4ae3868e17a8b46e",
-      "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
-      "link": "https://www.ithome.com/1/046/607.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T16:25:56+00:00",
-      "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排，除数据备份与迁移功能外，其他功能都会停止使用。IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测；可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景。今年 7 月，有报道称腾讯发布内部组织调整通知",
-      "fetched_at": "2026-12-23T21:14:56.607120+00:00"
-    },
-    {
-      "id": "ddacad3fc263e494",
-      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
-      "link": "https://www.ithome.com/1/046/606.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T16:13:41+00:00",
-      "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“听说上面的表情，只有鸿蒙手机才能看到。”IT之家注意到，从网页端查看博主的微博确实无法看见这一表情，不过搭载鸿蒙系统的手机上却可以正常显示（安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。IT之家注：Emoji 表情符号系",
-      "fetched_at": "2026-12-23T21:14:56.607161+00:00"
-    },
-    {
-      "id": "239ecc3ad8ec81e1",
-      "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
-      "link": "https://www.ithome.com/1/046/605.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T16:05:22+00:00",
-      "summary": "IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》，限免截至 12 月 25 日 0:00。领取链接：《Fortune Seller》IT之家附《Fortune Seller》游戏简介：以古物为筹码，售卖命运欢迎来到 《Fortune Seller》，这款风格诡谲黑暗的 Roguelike 游戏，讲述经营古董小店的故事。在这里每一笔交易都可能是你的最后一单",
-      "fetched_at": "2026-12-23T21:14:56.607196+00:00"
-    },
-    {
-      "id": "b80143faeda73a29",
-      "title": "全球参赛次数最多的雪佛兰克尔维特 C5.R 赛车将拍卖，曾征战 71 场比赛",
-      "link": "https://www.ithome.com/1/046/597.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T15:19:54+00:00",
-      "summary": "IT之家 12 月 23 日消息，根据 Mecum Auctions 官方拍卖目录，一辆拥有丰富赛事经历的 2002 款雪佛兰 Corvette C5.R GT1 赛车即将登上拍卖会。这辆赛车的底盘编号为 007，曾参加 71 场比赛。Mecum Auctions 将于 2027 年 1 月 16 日在美国佛罗里达州基西米拍卖会上对其进行拍卖，预估价格为 125 万至 150 万美元（IT之家注：",
-      "fetched_at": "2026-12-23T15:42:41.964740+00:00"
-    },
-    {
-      "id": "44674a034e481551",
-      "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
-      "link": "https://www.ithome.com/1/046/596.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T15:15:34+00:00",
-      "summary": "IT之家 12 月 23 日消息，在 Kimi 首款 Flash 模型 K3.2 Flash 上线次日，月之暗面发布《关于套餐额度调整的说明》，宣布取消 Kimi 老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度。根据说明，调整包含三项内容。首先，取消老套餐的周额度限制，官方承认“对老套餐的周额度设计考虑不周”。其次，新老订阅用户统一重置一周额度，回退月额度的 25%，用量不足 25% 的",
-      "fetched_at": "2026-12-23T15:42:41.964775+00:00"
-    },
-    {
-      "id": "fd3f2925c6920264",
-      "title": "漫威《复仇者联盟 5》总票房超 8.78 亿，进入 2026 年度票房榜前十",
-      "link": "https://www.ithome.com/1/046/595.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T15:10:57+00:00",
-      "summary": "IT之家 12 月 23 日消息，据灯塔专业版，截至当前影片《复仇者联盟 5》总票房超 8.78 亿（含预售），进入 2026 年度票房榜前十。据IT之家今日早些时候报道，12 月 22 日接受 HUGE* Conversations 节目采访时，漫威影业总裁凯文 · 费奇（Kevin Feige）确认《复仇者联盟 6：秘密战争》（Avengers: Secret Wars）将是漫威电影宇宙（MC",
-      "fetched_at": "2026-12-23T15:42:41.964798+00:00"
-    },
-    {
-      "id": "898a86a82951422e",
-      "title": "SE 开发者谈《最终幻想 7》重制版规划：我们一开始就规划了三部曲",
-      "link": "https://www.ithome.com/1/046/594.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T15:07:49+00:00",
-      "summary": "IT之家 12 月 23 日消息，SE（史克威尔艾尼克斯）开发者近日接受外媒 GameInformer 采访，谈到《最终幻想 7》重制版的规划问题。IT之家从原报道获悉，SE 执行董事滨口直树表示：“如今有了《重生》和《启示录》，大家都会理所当然地认为游戏应该有世界地图、能够自由飞行。但我们一开始重制时，这些东西都不存在。在那个阶段，光是确定怎么重建画面、重构人物形象以及世界观，就已经充满挑战。”",
-      "fetched_at": "2026-12-23T15:42:41.964813+00:00"
-    },
-    {
-      "id": "8cf81f274493f648",
-      "title": "小米雷军拟入局芯片测试设备公司",
-      "link": "https://www.ithome.com/1/046/593.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T15:05:46+00:00",
-      "summary": "IT之家 12 月 23 日消息，精测电子今日晚间发布公告称，公司控股子公司武汉精鸿电子技术有限公司（以下简称武汉精鸿）为了加快半导体测试设备业务的拓展进度，拟以增资扩股方式引入投资者。具体来看，武汉精鸿拟引入的投资者为北京小米智造股权投资基金合伙企业（有限合伙）（以下简称北京小米智造基金）、中电科（苏州）人工智能产业股权基金（有限合伙）（以下简称电科）。IT之家注意到，北京小米智造基金的实控人是",
-      "fetched_at": "2026-12-23T15:42:41.964836+00:00"
-    },
-    {
-      "id": "ac61ac2f2684fb13",
-      "title": "智谱开源 GLM-5.4 AI 模型，总参数 754B",
-      "link": "https://www.ithome.com/1/046/592.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T14:53:13+00:00",
-      "summary": "IT之家 12 月 23 日消息，智谱 GLM 5.4 权重现已在 Hugging Face、ModelScope 开放，总参数 754B。据IT之家此前报道，11 月 23 日，GLM-5.4 正式发布；12 月 2 日，GLM-5.4 API 正式上线。据介绍，GLM-5.4 是智谱第一代采用 Loop Transformer 架构的旗舰模型，智能水平达到 2-3T 级模型。极致的 Scali",
-      "fetched_at": "2026-12-23T15:42:41.964860+00:00"
-    },
-    {
-      "id": "6058459dbcfa7769",
-      "title": "技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
-      "link": "https://www.ithome.com/1/046/591.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T14:48:54+00:00",
-      "summary": "IT之家 12 月 23 日消息，Reddit 用户 u/M4RKJORDAN 近日发文称，他的技嘉 AORUS 15 XE4 游戏本在合盖待机一晚上后过热，键盘甚至都直接变形。据该用户所述，他的笔记本合盖后本应处于待机状态，可是第二天一早他发现电脑严重受损，CPU / GPU 热管上方的几十个键帽直接被烤变形了。并且他看到笔记本损坏时，主板的电源指示灯仍然亮着，这证明系统在温度失控的情况下仍保持",
-      "fetched_at": "2026-12-23T15:42:41.964879+00:00"
-    },
-    {
-      "id": "c490e8931fa35c6e",
-      "title": "被团队研发药物的受试者夸“配享太庙”，蔡磊回应称真正伟大的是这个科技爆发、和平发展的时代",
-      "link": "https://www.ithome.com/1/046/590.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T14:32:46+00:00",
-      "summary": "IT之家 12 月 23 日消息，据四川观察今日报道，蔡磊团队参与推动的 SOD1 基因突变型渐冻症候选药已完成 Ⅰ 期临床，进入 Ⅱ 期。该药物的受试者之一、成都患者仇佳说，这款药让她的病情得到了明显的改善。她还直言：“蔡总配享太庙，真的。”IT之家注：“配享太庙”是中国古代朝廷给予大臣的最高礼遇，原指功臣去世后祔祀于帝王宗庙、接受祭拜；如今网络上常用来夸赞某人或某件事“功劳极大、实至名归”。蔡",
-      "fetched_at": "2026-12-23T15:42:41.964911+00:00"
-    },
-    {
-      "id": "e1ce26e4d736de56",
-      "title": "达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨",
-      "link": "https://www.ithome.com/1/046/589.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T14:30:52+00:00",
-      "summary": "IT之家 12 月 23 日消息，达美乐英国前天在 X 平台发文，再度调侃索尼 PlayStation 停产实体光盘的计划：“今年圣诞节，或许可以给 PlayStation 送一份数字版披萨。”据IT之家此前报道，索尼今年 7 月宣布，自 2028 年 1 月起，PlayStation 平台的新游戏将仅以数字形式发售，不再推出实体光盘版本。此举引发众怒，玩家们担忧游戏所有权、游戏保存等问题，也担心",
-      "fetched_at": "2026-12-23T15:42:41.964930+00:00"
-    },
-    {
-      "id": "51584ccbe93d6e5f",
-      "title": "微软承认 WinUI 存在内存泄漏 Bug：修复后 Win11 窗口缩放额外占用从 138.7MB 降至 11.3MB",
-      "link": "https://www.ithome.com/1/046/587.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T14:20:46+00:00",
-      "summary": "IT之家 12 月 23 日消息，据 Windows Latest 今日报道，微软承认 WinUI 框架存在大量缺陷，Windows 11 原生应用甚至可能在调整窗口大小时出现严重内存泄漏。微软已经在着手修复相关问题，其中一项针对 WinUI 3 的优化已于当地时间 12 月 22 日合并至开发分支，使相同测试场景下的额外内存占用从 138.7MB 降至 11.3MB。IT之家注：WinUI 是微",
-      "fetched_at": "2026-12-23T15:42:41.964987+00:00"
-    },
-    {
-      "id": "32171e862781da76",
-      "title": "Nothing 首款 C 系列手机 Phone (4c) 曝光：采用聚碳酸酯机身与 LCD 屏",
-      "link": "https://www.ithome.com/1/046/585.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T14:14:04+00:00",
-      "summary": "IT之家 12 月 23 日消息，Android Headlines 于当地时间 12 月 23 日曝光了 Nothing 旗下首款 C 系列机型 Nothing Phone (4c)。这是一款面向印度市场的入门级手机，预计于新年期间发布（预计在圣诞节后开启预热，正式发布则定于 12 月下旬至 1 月上旬之间）。IT之家获悉，C 系列定位比今年推出的 B 系列更加亲民（价格更低），Nothing ",
-      "fetched_at": "2026-12-23T15:42:41.965009+00:00"
-    },
-    {
-      "id": "bbca1ddf23143762",
-      "title": "华为工程师助力 Linux 7.5 优化，进一步降低 AMD EPYC 服务器延迟",
-      "link": "https://www.ithome.com/1/046/584.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T14:11:54+00:00",
-      "summary": "IT之家 12 月 23 日消息，得益于华为工程师 Luo Gengkun 最新提交的代码，AMD EPYC 服务器处理器有望从 Linux 7.5 内核调度器更新中获得更多额外性能提升。最新合并到 Linux 7.5 的开发分支，其中有一项针对缓存感知调度（Cache Aware Scheduling，CAS）的优化，在 Valkey 服务器测试中进一步降低了 p99 延迟，并在 Hackben",
-      "fetched_at": "2026-12-23T15:42:41.965050+00:00"
-    },
-    {
-      "id": "41134e04fc6ecfd6",
-      "title": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
-      "link": "https://www.ithome.com/1/046/583.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "category": "tech",
-      "published_at": "2026-12-23T14:07:02+00:00",
-      "summary": "IT之家 12 月 23 日消息，外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计小巧，定位日常穿戴设备，预计将在 CES 2027 亮相。IT之家从原报道获悉，这款产品采用圆形外观，提供黑色和银色两种配色。设备带有一枚 1600 万像素方形摄像头，用户可通过语音指令拍摄横向或纵向照片，并支持 4K 30fps 视频录制。摩托罗拉还为该设备配备了隐私遮挡盖，当",
-      "fetched_at": "2026-12-23T15:42:41.965065+00:00"
     }
   ]
 }
